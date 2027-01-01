@@ -1,0 +1,1867 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>阿泽的 2026 年度故事书 · ZE YIN MMXXVI</title>
+  <meta name="description" content="43 张 2026 真实足迹照片 × 6 大互动图谱：香港破四、鸟巢舞美、崇礼越山向海、瑞士硕士、创立无界灵境、打卡东京与新加坡！" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ze-yin-2026.vercel.app/" />
+  <meta property="og:title" content="一边全马破四，一边用 AI 造世界｜阿泽的 2026 年度故事书" />
+  <meta property="og:description" content="43 张 2026 真实足迹照片 × 6 大互动图谱：从香港破四全马、鸟巢超燃舞美、瑞士硕士 Offer，到东京塔夜色与新加坡 Google 总部。" />
+  <meta property="og:image" content="https://ze-yin-2026.vercel.app/assets/plates/diorama_01_world.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23F4F1EA'/><circle cx='16' cy='16' r='8' fill='%23C84B31'/></svg>" />
+  <style>
+    :root {
+      --bg: #F4F1EA;
+      --bg-alt: #EDE8DD;
+      --surface: #FAF8F3;
+      --surface-2: #E6E0D3;
+      --card-mat: #FFFFFF;
+      --ink: #181816;
+      --ink-2: #4A4842;
+      --muted: #7F7A70;
+      --hairline: rgba(24, 24, 22, 0.11);
+      --hairline-strong: rgba(24, 24, 22, 0.24);
+      --accent: #C84B31;
+      --cobalt: #1F4E79;
+      --pine: #386150;
+      --sand: #8C7D68;
+      --nav-bg: rgba(244, 241, 234, 0.90);
+      --shadow-card: 0 10px 28px rgba(24, 24, 22, 0.08), 0 1px 3px rgba(24, 24, 22, 0.06);
+      --shadow-hover: 0 18px 40px rgba(24, 24, 22, 0.14), 0 3px 8px rgba(24, 24, 22, 0.08);
+      --serif: 'Songti SC', 'STSong', 'Source Han Serif SC', 'Noto Serif CJK SC', 'Iowan Old Style', Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      --mono: 'SF Mono', ui-monospace, 'Menlo', monospace;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [data-theme="charcoal"] {
+      --bg: #131416;
+      --bg-alt: #181A1E;
+      --surface: #1E2025;
+      --surface-2: #272A30;
+      --card-mat: #212429;
+      --ink: #F2EFE7;
+      --ink-2: #C2BEB4;
+      --muted: #8B867D;
+      --hairline: rgba(242, 239, 231, 0.11);
+      --hairline-strong: rgba(242, 239, 231, 0.24);
+      --accent: #E26E55;
+      --cobalt: #72A4D1;
+      --pine: #6FAD94;
+      --sand: #B8A78E;
+      --nav-bg: rgba(19, 20, 22, 0.90);
+      --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.35);
+      --shadow-hover: 0 20px 44px rgba(0, 0, 0, 0.5);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; max-width: 100%; overflow-x: clip; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 14.5px;
+      line-height: 1.75;
+      max-width: 100%;
+      overflow-x: clip;
+      transition: background 0.4s var(--ease), color 0.4s var(--ease);
+    }
+
+    #progressBar {
+      position: fixed; top: 0; left: 0; height: 2.5px; width: 0%;
+      background: linear-gradient(90deg, var(--cobalt), var(--accent)); z-index: 999;
+    }
+
+    .swiss-nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+      background: var(--nav-bg);
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      border-bottom: 0.5px solid var(--hairline-strong);
+    }
+    .swiss-nav-inner {
+      max-width: 1240px; margin: 0 auto; padding: 0 32px; height: 52px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .nav-mark {
+      font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em;
+      font-weight: 600; color: var(--ink); white-space: nowrap;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .nav-mark i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); display: inline-block; }
+    .nav-links { display: flex; align-items: center; gap: 3px; overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 1; justify-content: center; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      text-decoration: none; color: var(--muted); font-size: 12.2px; font-weight: 500;
+      padding: 5px 10px; border-radius: 4px; white-space: nowrap; transition: color 0.2s, background 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); background: var(--surface-2); }
+    .nav-tools { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .tool-btn {
+      appearance: none; border: 0.5px solid var(--hairline-strong); background: transparent;
+      color: var(--ink); font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.06em;
+      padding: 5px 10px; border-radius: 4px; cursor: pointer; white-space: nowrap; transition: all 0.2s;
+    }
+    .tool-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .tool-btn.primary { background: var(--accent); border-color: var(--accent); color: #FFF; }
+    .tool-btn.primary:hover { opacity: 0.9; color: #FFF; }
+
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+
+    .hero { padding: 92px 0 56px; border-bottom: 0.5px solid var(--hairline-strong); }
+    .hero-top-meta {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+      padding-bottom: 16px; margin-bottom: 34px;
+      border-bottom: 0.5px solid var(--hairline-strong);
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.16em; color: var(--muted);
+      text-transform: uppercase;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 36px; align-items: center;
+      margin-bottom: 36px;
+    }
+    .hero-kicker {
+      font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em;
+      color: var(--accent); text-transform: uppercase; margin-bottom: 14px;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .hero-h1 {
+      font-family: var(--serif); font-size: clamp(2.3rem, 3.6vw, 3.45rem);
+      font-weight: 600; line-height: 1.18; letter-spacing: -0.015em; margin-bottom: 16px;
+    }
+    .hero-h1 em { font-style: italic; color: var(--accent); font-weight: 500; }
+    .hero-deck {
+      font-size: 15.2px; color: var(--ink-2); font-weight: 400; line-height: 1.82;
+      max-width: 480px; margin-bottom: 22px;
+    }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .h-tag {
+      font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 99px;
+      background: var(--surface); border: 0.5px solid var(--hairline-strong); color: var(--ink-2);
+      white-space: nowrap;
+    }
+    .h-tag.red { border-color: rgba(200,75,49,0.45); color: var(--accent); background: rgba(200,75,49,0.06); }
+    .h-tag.blue { border-color: rgba(31,78,121,0.45); color: var(--cobalt); background: rgba(31,78,121,0.06); }
+    .h-tag.pine { border-color: rgba(56,97,80,0.45); color: var(--pine); background: rgba(56,97,80,0.06); }
+
+    .diorama-stage { position: relative; overflow: hidden; border-radius: 6px; }
+    .diorama-stage img {
+      width: 100%; height: auto; display: block;
+      filter: brightness(1.012);
+      -webkit-mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 76%, transparent 100%);
+      mask-image: radial-gradient(ellipse 94% 92% at 50% 50%, #000 76%, transparent 100%);
+    }
+    .act.tinted .diorama-stage {
+      background: #F4F1EA; padding: 10px; border: 0.5px solid var(--hairline-strong);
+      border-radius: 8px; box-shadow: var(--shadow-card);
+    }
+    .act.tinted .diorama-stage img {
+      filter: none; -webkit-mask-image: none; mask-image: none; border-radius: 4px;
+    }
+    [data-theme="charcoal"] .diorama-stage {
+      background: #F4F1EA; padding: 10px; border: 0.5px solid rgba(242,239,231,0.2);
+      border-radius: 8px;
+    }
+    [data-theme="charcoal"] .diorama-stage img {
+      filter: none; -webkit-mask-image: none; mask-image: none; border-radius: 4px;
+    }
+    .print-frame {
+      background: #F4F1EA; border: 0.5px solid var(--hairline-strong);
+      border-radius: 6px; overflow: hidden; box-shadow: var(--shadow-card);
+    }
+    .print-frame img { width: 100%; height: auto; display: block; }
+    .plate-foot {
+      display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px;
+      padding-top: 8px; margin-top: 8px; border-top: 0.5px solid var(--hairline);
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .filmstrip-wrap {
+      margin-bottom: 34px; padding: 18px 20px;
+      background: var(--surface); border: 0.5px solid var(--hairline-strong);
+      border-radius: 8px;
+    }
+    .filmstrip-head {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filmstrip-title { font-size: 13px; font-weight: 600; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+    .filmstrip-hint { font-family: var(--mono); font-size: 10.5px; color: var(--muted); }
+    .filmstrip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .film-chip {
+      appearance: none; border: 0.5px solid var(--hairline); background: var(--card-mat);
+      border-radius: 6px; padding: 7px 7px 10px; text-align: left; cursor: pointer;
+      box-shadow: var(--shadow-card); transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease);
+    }
+    .film-chip:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: var(--accent); }
+    .fc-img { width: 100%; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; background: var(--surface-2); margin-bottom: 8px; }
+    .fc-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.45s var(--ease); }
+    .film-chip:hover .fc-img img { transform: scale(1.05); }
+    .fc-meta { display: flex; flex-direction: column; gap: 2px; padding: 0 2px; }
+    .fc-date { font-family: var(--mono); font-size: 9.5px; color: var(--muted); }
+    .fc-tag { font-size: 12px; font-weight: 600; color: var(--ink); line-height: 1.3; }
+
+    .swiss-kpi {
+      display: grid; grid-template-columns: repeat(6, 1fr);
+      border-top: 1.5px solid var(--ink); border-bottom: 0.5px solid var(--hairline-strong);
+    }
+    .sk-cell {
+      padding: 18px 14px 16px; border-right: 0.5px solid var(--hairline);
+      display: flex; flex-direction: column; justify-content: space-between; min-width: 0;
+    }
+    .sk-cell:last-child { border-right: none; }
+    .sk-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .sk-k { font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.12em; color: var(--muted); text-transform: uppercase; }
+    .spark-svg { width: 56px; height: 18px; flex-shrink: 0; }
+    .sk-v {
+      font-family: var(--serif); font-size: clamp(1.65rem, 2.15vw, 2.15rem); font-weight: 600;
+      line-height: 1.05; font-variant-numeric: tabular-nums; margin-bottom: 4px;
+    }
+    .sk-v span { font-family: var(--mono); font-size: 11px; font-weight: 500; color: var(--accent); margin-left: 3px; }
+    .sk-s { font-size: 11.5px; color: var(--ink-2); line-height: 1.45; }
+
+    .story-bridge {
+      display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; max-width: 100%;
+      font-size: 13px; color: var(--ink-2); font-style: italic;
+      padding: 7px 14px; margin-bottom: 22px; border-radius: 14px;
+      background: var(--surface); border: 0.5px solid var(--hairline-strong);
+    }
+    .story-bridge b { color: var(--accent); font-style: normal; font-family: var(--mono); font-size: 11px; flex-shrink: 0; }
+
+    section.act { padding: 80px 0; border-bottom: 0.5px solid var(--hairline-strong); }
+    section.act.tinted { background: var(--bg-alt); }
+    .act-head {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 38px; align-items: end;
+      margin-bottom: 38px; padding-bottom: 18px; border-bottom: 0.5px solid var(--hairline);
+    }
+    .act-tag {
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 10px;
+    }
+    .act-h2 {
+      font-family: var(--serif); font-size: clamp(1.85rem, 2.85vw, 2.55rem);
+      font-weight: 600; line-height: 1.2; letter-spacing: -0.015em;
+    }
+    .act-dek { font-size: 14.6px; color: var(--ink-2); font-weight: 400; line-height: 1.8; }
+    .act-dek strong { color: var(--ink); font-weight: 600; }
+
+    .g-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px; align-items: start; }
+    .g-12 { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 38px; align-items: center; }
+    .g-21 { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 38px; align-items: center; }
+    .g-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--ink); border-bottom: 0.5px solid var(--hairline-strong); }
+    .g-2 > *, .g-12 > *, .g-21 > *, .g-4 > *, .act-head > *, .hero-grid > * { min-width: 0; }
+
+    .story-gallery-head {
+      display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px;
+      margin: 34px 0 16px; padding-top: 24px; border-top: 0.5px solid var(--hairline-strong);
+    }
+    .sg-title { font-family: var(--serif); font-size: 1.38rem; font-weight: 600; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .sg-pill {
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; color: var(--accent);
+      background: rgba(200,75,49,0.08); border: 0.5px solid rgba(200,75,49,0.3);
+      padding: 2px 8px; border-radius: 99px;
+    }
+    .sg-hint { font-family: var(--mono); font-size: 10.5px; color: var(--muted); }
+
+    .photo-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: stretch; }
+    .photo-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+
+    .photo-card {
+      background: var(--card-mat);
+      border: 0.5px solid var(--hairline-strong);
+      border-radius: 7px;
+      padding: 9px 9px 13px;
+      box-shadow: var(--shadow-card);
+      cursor: pointer;
+      transition: transform 0.32s var(--ease), box-shadow 0.32s var(--ease), border-color 0.25s;
+      display: flex; flex-direction: column; height: 100%;
+    }
+    .photo-card:hover, .photo-card:focus-visible {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+      outline: none;
+    }
+    .pc-frame {
+      position: relative; width: 100%; overflow: hidden; border-radius: 4px;
+      background: var(--surface-2); margin-bottom: 10px; flex-shrink: 0;
+    }
+    .pc-frame.ar-43 { aspect-ratio: 4 / 3; }
+    .pc-frame.ar-54 { aspect-ratio: 5 / 4.2; }
+    .pc-frame.ar-sq { aspect-ratio: 1 / 1; }
+    .pc-frame.ar-45 { aspect-ratio: 4 / 4.7; }
+    .pc-frame img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.5s var(--ease);
+    }
+    .photo-card:hover .pc-frame img { transform: scale(1.045); }
+
+    .pc-loc {
+      position: absolute; left: 8px; bottom: 8px;
+      font-size: 11px; font-weight: 600; line-height: 1.25;
+      color: #FAF8F3; background: rgba(24, 24, 22, 0.72);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      padding: 4px 9px; border-radius: 99px;
+      border: 0.5px solid rgba(255,255,255,0.22);
+      max-width: calc(100% - 44px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .pc-loc.red { background: rgba(200, 75, 49, 0.88); }
+    .pc-loc.blue { background: rgba(31, 78, 121, 0.88); }
+    .pc-loc.pine { background: rgba(56, 97, 80, 0.88); }
+
+    .pc-zoom {
+      position: absolute; right: 8px; top: 8px; width: 26px; height: 26px;
+      border-radius: 50%; background: rgba(24,24,22,0.58); color: #FFF;
+      display: flex; align-items: center; justify-content: center; font-size: 13px;
+      opacity: 0; transition: opacity 0.25s;
+    }
+    .photo-card:hover .pc-zoom { opacity: 1; }
+
+    .pc-cap { display: flex; flex-direction: column; gap: 3px; padding: 0 3px; }
+    .pc-date { font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; color: var(--muted); }
+    .pc-text { font-size: 12.6px; color: var(--ink); line-height: 1.5; font-weight: 400; }
+
+    .viz-block { padding: 20px 0; }
+    .viz-head {
+      display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px;
+      margin-bottom: 14px;
+    }
+    .viz-title { font-family: var(--serif); font-size: 1.32rem; font-weight: 600; }
+    .viz-meta { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+
+    .readout-bar {
+      margin-top: 14px; padding: 13px 18px; border-radius: 6px;
+      background: var(--surface); border-left: 3px solid var(--accent);
+      border-top: 0.5px solid var(--hairline); border-right: 0.5px solid var(--hairline); border-bottom: 0.5px solid var(--hairline);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+      font-size: 13.5px;
+    }
+    .readout-bar strong { font-family: var(--serif); font-size: 1.08rem; color: var(--ink); margin-right: 10px; }
+    .readout-bar span { color: var(--ink-2); }
+    .readout-hint { font-family: var(--mono); font-size: 10px; color: var(--muted); letter-spacing: 0.08em; }
+
+    .plaque-row {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+      border-top: 1.5px solid var(--ink); border-bottom: 0.5px solid var(--hairline-strong);
+      margin: 24px 0 32px; background: var(--surface); border-radius: 4px; overflow: hidden;
+    }
+    .plaque { padding: 20px 24px; border-right: 0.5px solid var(--hairline); }
+    .plaque:last-child { border-right: none; }
+    .plaque-k { font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; color: var(--accent); text-transform: uppercase; }
+    .plaque-k.blue { color: var(--cobalt); }
+    .plaque h3 { font-family: var(--serif); font-size: 1.32rem; font-weight: 600; margin: 5px 0 7px; }
+    .plaque p { font-size: 13.3px; color: var(--ink-2); line-height: 1.65; }
+
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .swiss-table { width: 100%; border-collapse: collapse; font-size: 13.2px; }
+    .swiss-table th {
+      text-align: left; font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--muted); padding: 8px 6px;
+      border-bottom: 0.5px solid var(--hairline-strong); font-weight: 500;
+    }
+    .swiss-table td { padding: 10px 6px; border-bottom: 0.5px solid var(--hairline); color: var(--ink-2); vertical-align: top; }
+    .swiss-table td:first-child { color: var(--ink); font-weight: 600; white-space: nowrap; }
+    .swiss-table td.num, .swiss-table th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--cobalt); font-weight: 600; }
+    .swiss-table td.num.red { color: var(--accent); }
+
+    .m-cell { padding: 18px 16px; border-right: 0.5px solid var(--hairline); }
+    .m-cell:last-child { border-right: none; }
+    .m-k { font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
+    .m-v { font-family: var(--serif); font-size: 2.1rem; font-weight: 600; line-height: 1.1; margin: 6px 0 4px; font-variant-numeric: tabular-nums; }
+    .m-v.red { color: var(--accent); }
+    .m-v.blue { color: var(--cobalt); }
+    .m-v.pine { color: var(--pine); }
+    .m-s { font-size: 12px; color: var(--ink-2); }
+
+    .tier-row {
+      display: grid; grid-template-columns: 1fr 1.45fr 1fr; gap: 0;
+      border-top: 0.5px solid var(--hairline-strong); border-bottom: 0.5px solid var(--hairline-strong);
+      margin-top: 26px;
+    }
+    .tier-c { padding: 18px 20px; border-right: 0.5px solid var(--hairline); opacity: 0.68; }
+    .tier-c:last-child { border-right: none; }
+    .tier-c.you { opacity: 1; background: var(--surface); border-top: 2.5px solid var(--accent); margin-top: -1px; }
+    .tier-c h4 { font-family: var(--serif); font-size: 1.18rem; font-weight: 600; margin: 4px 0 6px; }
+    .tier-c p { font-size: 12.8px; color: var(--ink-2); line-height: 1.65; }
+
+    .quote-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
+    .q-card { padding: 14px 16px; border-left: 2.5px solid var(--cobalt); background: var(--surface); border-radius: 0 6px 6px 0; }
+    .q-card.red { border-left-color: var(--accent); }
+    .q-date { font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 4px; }
+    .q-txt { font-family: var(--serif); font-size: 1.04rem; line-height: 1.62; color: var(--ink); }
+
+    .strat-panel { border-top: 2px solid var(--ink); padding-top: 20px; }
+    .strat-panel.red { border-top-color: var(--accent); }
+    .strat-panel.blue { border-top-color: var(--cobalt); }
+    .strat-item { display: grid; grid-template-columns: 32px 1fr; gap: 12px; padding: 13px 0; border-bottom: 0.5px solid var(--hairline); }
+    .strat-n { font-family: var(--mono); font-size: 12px; color: var(--accent); font-weight: 700; padding-top: 2px; }
+    .strat-panel.blue .strat-n { color: var(--cobalt); }
+    .strat-t { font-family: var(--serif); font-size: 1.16rem; font-weight: 600; margin-bottom: 4px; }
+    .strat-d { font-size: 13px; color: var(--ink-2); line-height: 1.65; }
+
+    .viz-svg { width: 100%; height: auto; display: block; overflow: visible; }
+    .viz-kicker { fill: var(--muted); font-family: var(--mono); font-size: 10px; letter-spacing: 1.2px; }
+    .viz-lbl { fill: var(--ink); font-size: 11.5px; font-weight: 600; }
+    .viz-sub { fill: var(--muted); font-size: 10px; font-family: var(--sans); }
+    .viz-num { font-family: var(--mono); font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .viz-month { fill: var(--ink); font-family: var(--mono); font-size: 10px; font-weight: 500; }
+    .viz-lbl-halo { fill: var(--ink); font-size: 11px; font-weight: 600; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+    .viz-sub-halo { fill: var(--ink-2); font-size: 9.5px; paint-order: stroke; stroke: var(--bg); stroke-width: 3.5px; stroke-linejoin: round; }
+    .viz-callout-red { fill: var(--accent); font-family: var(--mono); font-size: 10px; font-weight: 600; paint-order: stroke; stroke: var(--bg); stroke-width: 3.5px; }
+    .viz-callout-blue { fill: var(--cobalt); font-family: var(--mono); font-size: 10px; font-weight: 600; paint-order: stroke; stroke: var(--bg); stroke-width: 3.5px; }
+    .swiss-grid-v { stroke: var(--hairline); stroke-width: 0.5; stroke-dasharray: 2,3; }
+    .swiss-rule { stroke: var(--hairline); stroke-width: 0.6; }
+    .ft-big-num { fill: var(--ink); font-family: var(--serif); font-size: 22px; font-weight: 600; }
+    .sk-flow { fill-opacity: 0.30; transition: fill-opacity 0.25s; cursor: pointer; }
+    .sk-flow.hl { fill-opacity: 0.72; }
+    .sk-flow.dim { fill-opacity: 0.08; }
+    .sk-node, .ch-arc, .ridge-hit { cursor: pointer; }
+    .sb-arc { stroke: var(--bg); stroke-width: 1; cursor: pointer; transition: opacity 0.2s; }
+    .sb-arc:hover { opacity: 0.82; }
+    .sb-lbl-in { fill: #FAF8F3; font-size: 10.5px; font-weight: 600; pointer-events: none; }
+    .sb-lbl-mid { fill: #FAF8F3; font-size: 9.5px; font-weight: 500; pointer-events: none; }
+    .sb-lbl-out { fill: var(--ink); font-size: 10.5px; font-weight: 500; pointer-events: none; }
+    .sb-center-num { fill: var(--ink); font-family: var(--serif); font-size: 24px; font-weight: 600; letter-spacing: 0.08em; }
+    .sb-center-sub { fill: var(--muted); font-family: var(--mono); font-size: 8.5px; letter-spacing: 1.4px; }
+    .ch-ribbon { fill-opacity: 0.34; transition: fill-opacity 0.25s; cursor: pointer; }
+    .ch-ribbon.hl { fill-opacity: 0.76; }
+    .ch-ribbon.dim { fill-opacity: 0.06; }
+    .rose-ring { fill: none; stroke: var(--hairline); stroke-width: 0.7; stroke-dasharray: 2,3; }
+    .rose-center-num { fill: var(--ink); font-family: var(--serif); font-size: 22px; font-weight: 600; }
+    .rose-center-sub { fill: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: 1px; }
+    .ft-land { fill: var(--surface-2); stroke: var(--hairline-strong); stroke-width: 0.6; stroke-linejoin: round; }
+    .ft-arc { fill: none; stroke-linecap: round; }
+    .ft-arc.dom { stroke: var(--cobalt); stroke-width: 1.3; stroke-dasharray: 3,3; opacity: 0.65; }
+    .ft-arc.intl { stroke: var(--accent); stroke-width: 1.5; opacity: 0.72; }
+    .ft-arc.intl-main { stroke: var(--accent); stroke-width: 2.3; opacity: 0.95; }
+    .ft-map-lbl { fill: var(--ink); font-size: 10.5px; font-weight: 600; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+
+    /* Cinema Lightbox */
+    .lb-backdrop {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(12, 13, 15, 0.92);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      display: none; align-items: center; justify-content: center;
+      padding: 28px;
+    }
+    .lb-backdrop.open { display: flex; }
+    .lb-dialog {
+      position: relative; max-width: 980px; width: 100%; max-height: 92vh;
+      display: flex; flex-direction: column; align-items: center; gap: 16px;
+    }
+    .lb-stage { position: relative; width: 100%; display: flex; align-items: center; justify-content: center; }
+    .lb-img {
+      max-width: 100%; max-height: 74vh; width: auto; height: auto;
+      border-radius: 6px; border: 4px solid #FAF8F3;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.65);
+      object-fit: contain;
+    }
+    .lb-info { text-align: center; color: #F2EFE7; max-width: 680px; }
+    .lb-top-row { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+    .lb-loc { font-size: 12px; font-weight: 600; background: var(--accent); color: #FFF; padding: 3px 11px; border-radius: 99px; }
+    .lb-date { font-family: var(--mono); font-size: 11px; color: #B8B3A9; }
+    .lb-count { font-family: var(--mono); font-size: 11px; color: #8C877E; }
+    .lb-cap { font-size: 15px; line-height: 1.6; color: #FAF8F3; }
+    .lb-btn {
+      position: fixed; top: 50%; transform: translateY(-50%);
+      width: 44px; height: 44px; border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.08);
+      color: #FFF; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+    }
+    .lb-btn:hover { background: var(--accent); border-color: var(--accent); }
+    .lb-prev { left: 20px; }
+    .lb-next { right: 20px; }
+    .lb-close { position: fixed; top: 18px; right: 22px; transform: none; width: 40px; height: 40px; font-size: 18px; }
+
+    footer { padding: 52px 0 72px; text-align: center; color: var(--muted); font-size: 12px; }
+    footer .colophon { font-family: var(--serif); font-size: 1.3rem; color: var(--ink); letter-spacing: 0.12em; margin-bottom: 10px; }
+    footer p { max-width: 760px; margin: 0 auto 8px; line-height: 1.75; }
+
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.5s var(--ease), transform 0.5s var(--ease); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    html.no-anim .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+
+    @media (max-width: 1060px) {
+      .hero-grid, .act-head, .g-2, .g-12, .g-21, .plaque-row, .tier-row { grid-template-columns: 1fr; gap: 24px; }
+      .filmstrip { grid-template-columns: repeat(3, 1fr); }
+      .swiss-kpi { grid-template-columns: repeat(3, 1fr); }
+      .photo-grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .photo-grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .g-4 { grid-template-columns: repeat(2, 1fr); }
+      .plaque, .tier-c, .m-cell { border-right: none; border-bottom: 0.5px solid var(--hairline); }
+    }
+    @media (max-width: 640px) {
+      .wrap, .swiss-nav-inner { padding: 0 16px; }
+      .nav-links { display: none; }
+      .filmstrip {
+        display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+        gap: 12px; padding-bottom: 4px; -webkit-overflow-scrolling: touch;
+      }
+      .film-chip { flex: 0 0 68%; scroll-snap-align: start; }
+      .swiss-kpi { grid-template-columns: repeat(2, 1fr); }
+      .photo-grid-4, .photo-grid-3, .quote-grid { grid-template-columns: 1fr; }
+      section.act { padding: 54px 0; }
+      .lb-prev { left: 8px; } .lb-next { right: 8px; }
+      .swiss-table td:first-child { white-space: normal; min-width: 88px; }
+    }
+    @media print {
+      .swiss-nav, #progressBar, .lb-backdrop { display: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      section.act { padding: 28px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progressBar"></div>
+
+  <nav class="swiss-nav" aria-label="年度故事导览">
+    <div class="swiss-nav-inner">
+      <div class="nav-mark"><i></i><span>阿泽的 2026</span></div>
+      <div class="nav-links">
+        <a href="#act-flow">故事总览</a>
+        <a href="#act-works">造梦开公司</a>
+        <a href="#act-acad">偷偷读个硕</a>
+        <a href="#act-ai">AI 外挂队</a>
+        <a href="#act-body">热血与晚安</a>
+        <a href="#act-global">走世界 44 城</a>
+        <a href="#act-sonic">烟火与音乐</a>
+        <a href="#act-2027">2027 预告</a>
+      </div>
+      <div class="nav-tools">
+        <button class="tool-btn primary" id="openAlbumBtn" type="button">📷 43张相册</button>
+        <button class="tool-btn" id="themeToggle" type="button">夜间</button>
+        <button class="tool-btn" onclick="window.print()" type="button">PDF</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 序幕 -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-top-meta">
+        <span>ZE YIN · 2026 年度人生故事书</span>
+        <span>2026.01.01 — 2026.12.31 · 43 张真实足迹照片 × 6 大互动图谱</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <div class="hero-kicker">PROLOGUE · 如果 2026 是一部电影</div>
+          <h1 class="hero-h1">一边全马<em>破四</em>，<br/>一边用 AI 造世界</h1>
+          <p class="hero-deck">
+            欢迎翻开尹泽的 2026！这一年真的玩太大了——年初在香港张开双臂跑进 4 小时、打卡港大红砖墙，夏天走进鸟巢看超燃舞美、去崇礼越山向海开香槟，秋天顺手成立了自己的公司、飞遍东京塔与新加坡 Google &amp; Ross 总部，中间还偷偷在清华和瑞士“升了个级”。
+          </p>
+          <div class="hero-badges">
+            <span class="h-tag red">🏢 9.11 无界灵境开业</span>
+            <span class="h-tag blue">🤖 AI 段位 Top 1%</span>
+            <span class="h-tag pine">🏃 香港破四 3:58:49</span>
+            <span class="h-tag">✈️ 44 城 · 4 国前 2%</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="diorama-stage">
+            <img src="assets/plates/diorama_01_world.jpg" alt="阿泽 2026 微缩世界岛等距 3D 模型" fetchpriority="high"/>
+          </div>
+          <div class="plate-foot">
+            <span>MINIATURE WORLD 01 · 阿泽的 2026 微缩宇宙</span>
+            <span>大屏展厅 · 5×GB10 超算 · 马拉松跑道 · 东京与新加坡</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="filmstrip-wrap">
+        <div class="filmstrip-head">
+          <div class="filmstrip-title">🎬 先看预告片：2026 五大“哇塞”名场面</div>
+          <div class="filmstrip-hint">点击任意照片，开启全屏影院画廊（共收录 43 张真实足迹）</div>
+        </div>
+        <div class="filmstrip">
+          <button type="button" class="film-chip" data-lb="1" aria-label="查看名场面：香港 · 渣打全马破四">
+      <div class="fc-img"><img src="assets/photos/p_hk_finish.jpg" alt="香港 · 渣打全马破四" style="object-position:50% 26%;"/></div>
+      <div class="fc-meta">
+        <span class="fc-date">2026.01.18</span>
+        <span class="fc-tag">01月 · 香港全马破四</span>
+      </div>
+    </button><button type="button" class="film-chip" data-lb="21" aria-label="查看名场面：瑞士 UMEF 开学典礼">
+      <div class="fc-img"><img src="assets/photos/p_umef_offer.jpg" alt="瑞士 UMEF 开学典礼" style="object-position:50% 24%;"/></div>
+      <div class="fc-meta">
+        <span class="fc-date">2026.05.30</span>
+        <span class="fc-tag">05月 · 瑞士硕士接Offer</span>
+      </div>
+    </button><button type="button" class="film-chip" data-lb="25" aria-label="查看名场面：北京 · 鸟巢舞美震撼现场">
+      <div class="fc-img"><img src="assets/photos/p_birdnest_stage.jpg" alt="北京 · 鸟巢舞美震撼现场" style="object-position:50% 38%;"/></div>
+      <div class="fc-meta">
+        <span class="fc-date">2026.06.14</span>
+        <span class="fc-tag">06月 · 鸟巢超燃舞美</span>
+      </div>
+    </button><button type="button" class="film-chip" data-lb="23" aria-label="查看名场面：崇礼 · 越山向海完赛">
+      <div class="fc-img"><img src="assets/photos/p_htc_champ.jpg" alt="崇礼 · 越山向海完赛" style="object-position:50% 25%;"/></div>
+      <div class="fc-meta">
+        <span class="fc-date">2026.06.14</span>
+        <span class="fc-tag">06月 · 越山向海开香槟</span>
+      </div>
+    </button><button type="button" class="film-chip" data-lb="42" aria-label="查看名场面：新加坡 · Google 总部">
+      <div class="fc-img"><img src="assets/photos/p_sg_google.jpg" alt="新加坡 · Google 总部" style="object-position:50% 28%;"/></div>
+      <div class="fc-meta">
+        <span class="fc-date">2026.11.28</span>
+        <span class="fc-tag">11月 · 打卡新加坡Google</span>
+      </div>
+    </button>
+        </div>
+      </div>
+
+      <div class="swiss-kpi">
+        <div class="sk-cell">
+          <div class="sk-top"><span class="sk-k">造物代码</span><svg viewBox="0 0 64 20" class="spark-svg" aria-hidden="true"><polyline points="2.0,17.0 7.5,9.2 12.9,16.0 18.4,16.5 23.8,15.4 29.3,14.9 34.7,14.4 40.2,10.8 45.6,8.2 51.1,9.7 56.5,6.1 62.0,3.0" fill="none" stroke="#1F4E79" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62.0" cy="3.0" r="2.1" fill="#1F4E79"/></svg></div>
+          <div class="sk-v">200<span>次提交</span></div>
+          <div class="sk-s">27+ 仓库 · 14 项酷炫成品</div>
+        </div>
+        <div class="sk-cell">
+          <div class="sk-top"><span class="sk-k">AI 拍档</span><svg viewBox="0 0 64 20" class="spark-svg" aria-hidden="true"><polyline points="2.0,17.0 7.5,13.2 12.9,9.5 18.4,10.2 23.8,9.8 29.3,8.1 34.7,8.8 40.2,6.1 45.6,5.4 51.1,4.4 56.5,4.7 62.0,3.0" fill="none" stroke="#C84B31" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62.0" cy="3.0" r="2.1" fill="#C84B31"/></svg></div>
+          <div class="sk-v">552<span>场协作</span></div>
+          <div class="sk-s">AGY 427 + Codex 125</div>
+        </div>
+        <div class="sk-cell">
+          <div class="sk-top"><span class="sk-k">脑洞记录</span><svg viewBox="0 0 64 20" class="spark-svg" aria-hidden="true"><polyline points="2.0,17.0 7.5,16.4 12.9,3.0 18.4,14.1 23.8,8.4 29.3,5.5 34.7,9.0 40.2,6.0 45.6,10.7 51.1,11.8 56.5,15.3 62.0,9.4" fill="none" stroke="#C84B31" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62.0" cy="9.4" r="2.1" fill="#C84B31"/></svg></div>
+          <div class="sk-v">19.1<span>万字</span></div>
+          <div class="sk-s">2,750 条语音 · 2,969 微信档</div>
+        </div>
+        <div class="sk-cell">
+          <div class="sk-top"><span class="sk-k">暴汗足迹</span><svg viewBox="0 0 64 20" class="spark-svg" aria-hidden="true"><polyline points="2.0,3.0 7.5,11.9 12.9,5.7 18.4,8.9 23.8,7.5 29.3,7.9 34.7,11.9 40.2,10.4 45.6,11.2 51.1,15.8 56.5,17.0 62.0,15.8" fill="none" stroke="#386150" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62.0" cy="15.8" r="2.1" fill="#386150"/></svg></div>
+          <div class="sk-v">866.1<span>km</span></div>
+          <div class="sk-s">196 场运动 · 2 场全马 · 4 泳 PR</div>
+        </div>
+        <div class="sk-cell">
+          <div class="sk-top"><span class="sk-k">环球打卡</span><svg viewBox="0 0 64 20" class="spark-svg" aria-hidden="true"><polyline points="2.0,11.8 7.5,14.1 12.9,17.0 18.4,16.6 23.8,8.2 29.3,12.9 34.7,12.2 40.2,13.3 45.6,7.1 51.1,4.5 56.5,3.0 62.0,3.7" fill="none" stroke="#1F4E79" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62.0" cy="3.7" r="2.1" fill="#1F4E79"/></svg></div>
+          <div class="sk-v">44<span>城 · 4国</span></div>
+          <div class="sk-s">306 天在路上 · 75,000+ km</div>
+        </div>
+        <div class="sk-cell">
+          <div class="sk-top"><span class="sk-k">耳机陪伴</span><svg viewBox="0 0 64 20" class="spark-svg" aria-hidden="true"><polyline points="2.0,16.5 12.0,17.0 22.0,11.1 32.0,3.0 42.0,7.9 52.0,10.0 62.0,12.3" fill="none" stroke="#8C7D68" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62.0" cy="12.3" r="2.1" fill="#8C7D68"/></svg></div>
+          <div class="sk-v">219.9<span>小时</span></div>
+          <div class="sk-s">266 天听歌 · 十年 2,956 天</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 第一章 -->
+  <section class="act" id="act-flow">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>CHAPTER 01</b> 先站到云端看一眼：这一整年的节奏是怎么玩转的？</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">CHAPTER 01 · 全年能量故事线</div>
+          <h2 class="act-h2">上半年是运动健将，<br/>下半年是开挂指挥官</h2>
+        </div>
+        <p class="act-dek">
+          把一整年的电脑、运动和飞行轨迹叠在一起，出现了一条超有意思的<strong>“神反转曲线”</strong>：上半年一路跑步、越野、游泳、开香槟；下半年突然切入创业+跨国+论文狂飙模式——靠着 <strong>AI 战队</strong>把一个人活成了一支精锐小分队！
+        </p>
+      </div>
+
+      <div class="viz-block reveal" style="border-bottom:0.5px solid var(--hairline); padding-bottom:34px; margin-bottom:26px;">
+        <div class="viz-head">
+          <h3 class="viz-title">时间去哪了？—— 精力 × AI 战队 → 年度果实流向图</h3>
+          <span class="viz-meta">把鼠标划到色块上，看能量怎么流动</span>
+        </div>
+        <svg viewBox="0 0 1120 440" class="viz-svg" id="sankeySvg" aria-label="2026 精力投入与AI战队放大桑基图">
+      <path d="M 228.0,44.0 C 390.0,44.0 390.0,44.0 552.0,44.0 L 552.0,89.6 C 390.0,89.6 390.0,89.6 228.0,89.6 Z" fill="#1F4E79" class="sk-flow" data-src="in_spatial" data-dst="mid_agy"><title>造梦大屏 & 海外现场 → Antigravity 深度拍档（占比 14%）</title></path><path d="M 228.0,89.6 C 390.0,89.6 390.0,168.8 552.0,168.8 L 552.0,214.5 C 390.0,214.5 390.0,135.3 228.0,135.3 Z" fill="#1F4E79" class="sk-flow" data-src="in_spatial" data-dst="mid_codex"><title>造梦大屏 & 海外现场 → Codex 大屏开发搭子（占比 14%）</title></path><path d="M 228.0,135.3 C 390.0,135.3 390.0,267.6 552.0,267.6 L 552.0,280.6 C 390.0,280.6 390.0,148.3 228.0,148.3 Z" fill="#1F4E79" class="sk-flow" data-src="in_spatial" data-dst="mid_auto"><title>造梦大屏 & 海外现场 → OpenClaw + 语音灵感（占比 4%）</title></path><path d="M 228.0,148.3 C 390.0,148.3 390.0,353.3 552.0,353.3 L 552.0,372.9 C 390.0,372.9 390.0,167.9 228.0,167.9 Z" fill="#1F4E79" class="sk-flow" data-src="in_spatial" data-dst="mid_phys"><title>造梦大屏 & 海外现场 → 肉身亲征 & 热血双脚（占比 6%）</title></path><path d="M 228.0,181.9 C 390.0,181.9 390.0,89.6 552.0,89.6 L 552.0,119.0 C 390.0,119.0 390.0,211.2 228.0,211.2 Z" fill="#4A7499" class="sk-flow" data-src="in_indie" data-dst="mid_agy"><title>独立脑洞 & 桌面超算 → Antigravity 深度拍档（占比 9%）</title></path><path d="M 228.0,211.2 C 390.0,211.2 390.0,214.5 552.0,214.5 L 552.0,237.3 C 390.0,237.3 390.0,234.0 228.0,234.0 Z" fill="#4A7499" class="sk-flow" data-src="in_indie" data-dst="mid_codex"><title>独立脑洞 & 桌面超算 → Codex 大屏开发搭子（占比 7%）</title></path><path d="M 228.0,234.0 C 390.0,234.0 390.0,280.6 552.0,280.6 L 552.0,306.7 C 390.0,306.7 390.0,260.1 228.0,260.1 Z" fill="#4A7499" class="sk-flow" data-src="in_indie" data-dst="mid_auto"><title>独立脑洞 & 桌面超算 → OpenClaw + 语音灵感（占比 8%）</title></path><path d="M 228.0,274.1 C 390.0,274.1 390.0,119.0 552.0,119.0 L 552.0,154.8 C 390.0,154.8 390.0,310.0 228.0,310.0 Z" fill="#C84B31" class="sk-flow" data-src="in_acad" data-dst="mid_agy"><title>清华升级 & 瑞士读硕 → Antigravity 深度拍档（占比 11%）</title></path><path d="M 228.0,310.0 C 390.0,310.0 390.0,237.3 552.0,237.3 L 552.0,253.6 C 390.0,253.6 390.0,326.3 228.0,326.3 Z" fill="#C84B31" class="sk-flow" data-src="in_acad" data-dst="mid_codex"><title>清华升级 & 瑞士读硕 → Codex 大屏开发搭子（占比 5%）</title></path><path d="M 228.0,326.3 C 390.0,326.3 390.0,306.7 552.0,306.7 L 552.0,326.3 C 390.0,326.3 390.0,345.8 228.0,345.8 Z" fill="#C84B31" class="sk-flow" data-src="in_acad" data-dst="mid_auto"><title>清华升级 & 瑞士读硕 → OpenClaw + 语音灵感（占比 6%）</title></path><path d="M 228.0,359.8 C 390.0,359.8 390.0,326.3 552.0,326.3 L 552.0,339.3 C 390.0,339.3 390.0,372.9 228.0,372.9 Z" fill="#8C7D68" class="sk-flow" data-src="in_life" data-dst="mid_auto"><title>暴汗奔跑 & 满世界浪 → OpenClaw + 语音灵感（占比 4%）</title></path><path d="M 228.0,372.9 C 390.0,372.9 390.0,372.9 552.0,372.9 L 552.0,412.0 C 390.0,412.0 390.0,412.0 228.0,412.0 Z" fill="#8C7D68" class="sk-flow" data-src="in_life" data-dst="mid_phys"><title>暴汗奔跑 & 满世界浪 → 肉身亲征 & 热血双脚（占比 12%）</title></path><path d="M 566.0,44.0 C 726.0,44.0 726.0,44.0 886.0,44.0 L 886.0,75.2 C 726.0,75.2 726.0,76.6 566.0,76.6 Z" fill="#1F4E79" class="sk-flow" data-src="mid_agy" data-dst="out_biz"><title>Antigravity 深度拍档 → 开公司 + 出海日新双丰收（占比 10%）</title></path><path d="M 566.0,76.6 C 726.0,76.6 726.0,151.6 886.0,151.6 L 886.0,189.0 C 726.0,189.0 726.0,115.7 566.0,115.7 Z" fill="#1F4E79" class="sk-flow" data-src="mid_agy" data-dst="out_prod"><title>Antigravity 深度拍档 → 14 项作品 & 605G 算力（占比 12%）</title></path><path d="M 566.0,115.7 C 726.0,115.7 726.0,240.5 886.0,240.5 L 886.0,277.9 C 726.0,277.9 726.0,154.8 566.0,154.8 Z" fill="#1F4E79" class="sk-flow" data-src="mid_agy" data-dst="out_sch"><title>Antigravity 深度拍档 → 拿硕士研究 & 哈佛亚军（占比 12%）</title></path><path d="M 566.0,168.8 C 726.0,168.8 726.0,75.2 886.0,75.2 L 886.0,112.6 C 726.0,112.6 726.0,208.0 566.0,208.0 Z" fill="#4A7499" class="sk-flow" data-src="mid_codex" data-dst="out_biz"><title>Codex 大屏开发搭子 → 开公司 + 出海日新双丰收（占比 12%）</title></path><path d="M 566.0,208.0 C 726.0,208.0 726.0,189.0 886.0,189.0 L 886.0,214.0 C 726.0,214.0 726.0,234.0 566.0,234.0 Z" fill="#4A7499" class="sk-flow" data-src="mid_codex" data-dst="out_prod"><title>Codex 大屏开发搭子 → 14 项作品 & 605G 算力（占比 8%）</title></path><path d="M 566.0,234.0 C 726.0,234.0 726.0,277.9 886.0,277.9 L 886.0,296.6 C 726.0,296.6 726.0,253.6 566.0,253.6 Z" fill="#4A7499" class="sk-flow" data-src="mid_codex" data-dst="out_sch"><title>Codex 大屏开发搭子 → 拿硕士研究 & 哈佛亚军（占比 6%）</title></path><path d="M 566.0,267.6 C 726.0,267.6 726.0,112.6 886.0,112.6 L 886.0,125.1 C 726.0,125.1 726.0,280.6 566.0,280.6 Z" fill="#C84B31" class="sk-flow" data-src="mid_auto" data-dst="out_biz"><title>OpenClaw + 语音灵感 → 开公司 + 出海日新双丰收（占比 4%）</title></path><path d="M 566.0,280.6 C 726.0,280.6 726.0,214.0 886.0,214.0 L 886.0,226.5 C 726.0,226.5 726.0,293.7 566.0,293.7 Z" fill="#C84B31" class="sk-flow" data-src="mid_auto" data-dst="out_prod"><title>OpenClaw + 语音灵感 → 14 项作品 & 605G 算力（占比 4%）</title></path><path d="M 566.0,293.7 C 726.0,293.7 726.0,296.6 886.0,296.6 L 886.0,302.9 C 726.0,302.9 726.0,300.2 566.0,300.2 Z" fill="#C84B31" class="sk-flow" data-src="mid_auto" data-dst="out_sch"><title>OpenClaw + 语音灵感 → 拿硕士研究 & 哈佛亚军（占比 2%）</title></path><path d="M 566.0,300.2 C 726.0,300.2 726.0,316.9 886.0,316.9 L 886.0,335.6 C 726.0,335.6 726.0,319.8 566.0,319.8 Z" fill="#C84B31" class="sk-flow" data-src="mid_auto" data-dst="out_glob"><title>OpenClaw + 语音灵感 → 环球旅行家 · 打卡 44 城（占比 6%）</title></path><path d="M 566.0,319.8 C 726.0,319.8 726.0,374.6 886.0,374.6 L 886.0,393.3 C 726.0,393.3 726.0,339.3 566.0,339.3 Z" fill="#C84B31" class="sk-flow" data-src="mid_auto" data-dst="out_body"><title>OpenClaw + 语音灵感 → 破四全马 & 220h 好音乐（占比 6%）</title></path><path d="M 566.0,353.3 C 726.0,353.3 726.0,125.1 886.0,125.1 L 886.0,137.6 C 726.0,137.6 726.0,366.4 566.0,366.4 Z" fill="#8C7D68" class="sk-flow" data-src="mid_phys" data-dst="out_biz"><title>肉身亲征 & 热血双脚 → 开公司 + 出海日新双丰收（占比 4%）</title></path><path d="M 566.0,366.4 C 726.0,366.4 726.0,335.6 886.0,335.6 L 886.0,360.6 C 726.0,360.6 726.0,392.4 566.0,392.4 Z" fill="#8C7D68" class="sk-flow" data-src="mid_phys" data-dst="out_glob"><title>肉身亲征 & 热血双脚 → 环球旅行家 · 打卡 44 城（占比 8%）</title></path><path d="M 566.0,392.4 C 726.0,392.4 726.0,393.3 886.0,393.3 L 886.0,412.0 C 726.0,412.0 726.0,412.0 566.0,412.0 Z" fill="#8C7D68" class="sk-flow" data-src="mid_phys" data-dst="out_body"><title>肉身亲征 & 热血双脚 → 破四全马 & 220h 好音乐（占比 6%）</title></path>
+      <text x="214.0" y="22" text-anchor="end" class="viz-kicker">01 · 你把时间花在了哪</text><text x="559.0" y="22" text-anchor="middle" class="viz-kicker">02 · 你的 AI 外挂战队</text><text x="900.0" y="22" text-anchor="start" class="viz-kicker">03 · 最后攒出的年度快乐果实</text><rect x="214.0" y="44.0" width="14" height="123.9" rx="2" fill="#1F4E79" class="sk-node" data-id="in_spatial"/><text x="202.0" y="102.9" text-anchor="end" class="viz-lbl">造梦大屏 & 海外现场</text><text x="202.0" y="117.9" text-anchor="end" class="viz-sub">鸟巢 · 东京 · 新加坡 · 38%</text><rect x="214.0" y="181.9" width="14" height="78.2" rx="2" fill="#4A7499" class="sk-node" data-id="in_indie"/><text x="202.0" y="218.0" text-anchor="end" class="viz-lbl">独立脑洞 & 桌面超算</text><text x="202.0" y="233.0" text-anchor="end" class="viz-sub">绘廊 · 投研 · 5×GB10 · 24%</text><rect x="214.0" y="274.1" width="14" height="71.7" rx="2" fill="#C84B31" class="sk-node" data-id="in_acad"/><text x="202.0" y="307.0" text-anchor="end" class="viz-lbl">清华升级 & 瑞士读硕</text><text x="202.0" y="322.0" text-anchor="end" class="viz-sub">驭风双班 · 3DGS 论文 · 22%</text><rect x="214.0" y="359.8" width="14" height="52.2" rx="2" fill="#8C7D68" class="sk-node" data-id="in_life"/><text x="202.0" y="382.9" text-anchor="end" class="viz-lbl">暴汗奔跑 & 满世界浪</text><text x="202.0" y="397.9" text-anchor="end" class="viz-sub">196 场 · 44 城 · 220h · 16%</text><rect x="552.0" y="44.0" width="14" height="110.8" rx="2" fill="#1F4E79" class="sk-node" data-id="mid_agy"/><text x="559.0" y="97.4" text-anchor="middle" class="viz-lbl-halo">Antigravity 深度拍档</text><text x="559.0" y="111.4" text-anchor="middle" class="viz-sub-halo">427 场 · 架构/论文/全栈</text><rect x="552.0" y="168.8" width="14" height="84.8" rx="2" fill="#4A7499" class="sk-node" data-id="mid_codex"/><text x="559.0" y="209.2" text-anchor="middle" class="viz-lbl-halo">Codex 大屏开发搭子</text><text x="559.0" y="223.2" text-anchor="middle" class="viz-sub-halo">125 场 · 20 自研技能包</text><rect x="552.0" y="267.6" width="14" height="71.7" rx="2" fill="#C84B31" class="sk-node" data-id="mid_auto"/><text x="559.0" y="301.5" text-anchor="middle" class="viz-lbl-halo">OpenClaw + 语音灵感</text><text x="559.0" y="315.5" text-anchor="middle" class="viz-sub-halo">284 自动化 · 2,750 语音</text><rect x="552.0" y="353.3" width="14" height="58.7" rx="2" fill="#8C7D68" class="sk-node" data-id="mid_phys"/><text x="559.0" y="380.7" text-anchor="middle" class="viz-lbl-halo">肉身亲征 & 热血双脚</text><text x="559.0" y="394.7" text-anchor="middle" class="viz-sub-halo">306 天在路上 · 866 km</text><rect x="886.0" y="44.0" width="14" height="93.6" rx="2" fill="#1F4E79" class="sk-node" data-id="out_biz"/><text x="912.0" y="87.8" text-anchor="start" class="viz-lbl">开公司 + 出海日新双丰收</text><text x="912.0" y="102.8" text-anchor="start" class="viz-sub">9.11 无界灵境 · 展台欢呼</text><rect x="886.0" y="151.6" width="14" height="74.9" rx="2" fill="#4A7499" class="sk-node" data-id="out_prod"/><text x="912.0" y="186.0" text-anchor="start" class="viz-lbl">14 项作品 & 605G 算力</text><text x="912.0" y="201.0" text-anchor="start" class="viz-sub">200 提交 · 22 期训战营</text><rect x="886.0" y="240.5" width="14" height="62.4" rx="2" fill="#C84B31" class="sk-node" data-id="out_sch"/><text x="912.0" y="268.7" text-anchor="start" class="viz-lbl">拿硕士研究 & 哈佛亚军</text><text x="912.0" y="283.7" text-anchor="start" class="viz-sub">11 项清华实验 · 8 门全修</text><rect x="886.0" y="316.9" width="14" height="43.7" rx="2" fill="#5E7B70" class="sk-node" data-id="out_glob"/><text x="912.0" y="335.7" text-anchor="start" class="viz-lbl">环球旅行家 · 打卡 44 城</text><text x="912.0" y="350.7" text-anchor="start" class="viz-sub">4 国前 2% · 75,000+ km</text><rect x="886.0" y="374.6" width="14" height="37.4" rx="2" fill="#8C7D68" class="sk-node" data-id="out_body"/><text x="912.0" y="390.3" text-anchor="start" class="viz-lbl">破四全马 & 220h 好音乐</text><text x="912.0" y="405.3" text-anchor="start" class="viz-sub">VO₂ 54 · 越山向海香槟</text>
+    </svg>
+      </div>
+
+      <div class="viz-block reveal">
+        <div class="viz-head">
+          <h3 class="viz-title">1–12 月五大能量起伏山脉（划过或点击每个月，解锁当月彩蛋！）</h3>
+          <span class="viz-meta">互动时间线 · 点击或悬停任意月份</span>
+        </div>
+        <svg viewBox="0 0 1120 390" class="viz-svg" id="ridgelineSvg" aria-label="2026 五维月度故事山脊图">
+      <line x1="188.0" y1="34" x2="188.0" y2="346" class="swiss-grid-v"/><text x="188.0" y="368" text-anchor="middle" class="viz-month">JAN</text><text x="188.0" y="382" text-anchor="middle" class="viz-sub">1月</text><line x1="256.5" y1="34" x2="256.5" y2="346" class="swiss-grid-v"/><text x="256.5" y="368" text-anchor="middle" class="viz-month">FEB</text><text x="256.5" y="382" text-anchor="middle" class="viz-sub">2月</text><line x1="325.1" y1="34" x2="325.1" y2="346" class="swiss-grid-v"/><text x="325.1" y="368" text-anchor="middle" class="viz-month">MAR</text><text x="325.1" y="382" text-anchor="middle" class="viz-sub">3月</text><line x1="393.6" y1="34" x2="393.6" y2="346" class="swiss-grid-v"/><text x="393.6" y="368" text-anchor="middle" class="viz-month">APR</text><text x="393.6" y="382" text-anchor="middle" class="viz-sub">4月</text><line x1="462.2" y1="34" x2="462.2" y2="346" class="swiss-grid-v"/><text x="462.2" y="368" text-anchor="middle" class="viz-month">MAY</text><text x="462.2" y="382" text-anchor="middle" class="viz-sub">5月</text><line x1="530.7" y1="34" x2="530.7" y2="346" class="swiss-grid-v"/><text x="530.7" y="368" text-anchor="middle" class="viz-month">JUN</text><text x="530.7" y="382" text-anchor="middle" class="viz-sub">6月</text><line x1="599.3" y1="34" x2="599.3" y2="346" class="swiss-grid-v"/><text x="599.3" y="368" text-anchor="middle" class="viz-month">JUL</text><text x="599.3" y="382" text-anchor="middle" class="viz-sub">7月</text><line x1="667.8" y1="34" x2="667.8" y2="346" class="swiss-grid-v"/><text x="667.8" y="368" text-anchor="middle" class="viz-month">AUG</text><text x="667.8" y="382" text-anchor="middle" class="viz-sub">8月</text><line x1="736.4" y1="34" x2="736.4" y2="346" class="swiss-grid-v"/><text x="736.4" y="368" text-anchor="middle" class="viz-month">SEP</text><text x="736.4" y="382" text-anchor="middle" class="viz-sub">9月</text><line x1="804.9" y1="34" x2="804.9" y2="346" class="swiss-grid-v"/><text x="804.9" y="368" text-anchor="middle" class="viz-month">OCT</text><text x="804.9" y="382" text-anchor="middle" class="viz-sub">10月</text><line x1="873.5" y1="34" x2="873.5" y2="346" class="swiss-grid-v"/><text x="873.5" y="368" text-anchor="middle" class="viz-month">NOV</text><text x="873.5" y="382" text-anchor="middle" class="viz-sub">11月</text><line x1="942.0" y1="34" x2="942.0" y2="346" class="swiss-grid-v"/><text x="942.0" y="368" text-anchor="middle" class="viz-month">DEC</text><text x="942.0" y="382" text-anchor="middle" class="viz-sub">12月</text>
+      <g class="ridge-row"><line x1="188" y1="90.0" x2="942" y2="90.0" class="swiss-rule"/><path d="M 188.0,26.8 C 199.4,33.5 233.7,65.3 256.5,67.4 C 279.4,69.4 302.2,41.5 325.1,39.3 C 347.9,37.0 370.8,52.4 393.6,53.8 C 416.5,55.2 439.3,48.2 462.2,47.4 C 485.0,46.6 507.9,45.5 530.7,48.7 C 553.6,52.0 576.4,65.0 599.3,66.8 C 622.1,68.7 645.0,60.4 667.8,59.9 C 690.7,59.5 713.5,60.1 736.4,64.2 C 759.2,68.3 782.1,80.3 804.9,84.6 C 827.8,88.9 850.6,90.0 873.5,90.0 C 896.3,90.0 930.6,85.6 942.0,84.7 L 942.0,90.0 L 188.0,90.0 Z" fill="#4C6E60" fill-opacity="0.22"/><path d="M 188.0,26.8 C 199.4,33.5 233.7,65.3 256.5,67.4 C 279.4,69.4 302.2,41.5 325.1,39.3 C 347.9,37.0 370.8,52.4 393.6,53.8 C 416.5,55.2 439.3,48.2 462.2,47.4 C 485.0,46.6 507.9,45.5 530.7,48.7 C 553.6,52.0 576.4,65.0 599.3,66.8 C 622.1,68.7 645.0,60.4 667.8,59.9 C 690.7,59.5 713.5,60.1 736.4,64.2 C 759.2,68.3 782.1,80.3 804.9,84.6 C 827.8,88.9 850.6,90.0 873.5,90.0 C 896.3,90.0 930.6,85.6 942.0,84.7" fill="none" stroke="#4C6E60" stroke-width="1.9"/><circle cx="188.0" cy="26.8" r="3.4" fill="#4C6E60"/><text x="172" y="86.0" text-anchor="end" class="viz-lbl">暴汗体能浪潮</text><text x="956" y="86.0" text-anchor="start" class="viz-sub" fill="#4C6E60">866.1 km · 1月峰 158 km</text></g><g class="ridge-row"><line x1="188" y1="148.0" x2="942" y2="148.0" class="swiss-rule"/><path d="M 188.0,140.0 C 199.4,139.0 233.7,140.2 256.5,134.0 C 279.4,127.8 302.2,108.4 325.1,102.8 C 347.9,97.2 370.8,99.5 393.6,100.7 C 416.5,101.9 439.3,112.6 462.2,110.0 C 485.0,107.4 507.9,87.8 530.7,85.2 C 553.6,82.6 576.4,92.9 599.3,94.3 C 622.1,95.6 645.0,90.1 667.8,93.5 C 690.7,96.8 713.5,107.9 736.4,114.4 C 759.2,120.9 782.1,128.7 804.9,132.7 C 827.8,136.6 850.6,138.0 873.5,138.3 C 896.3,138.6 930.6,135.2 942.0,134.5 L 942.0,148.0 L 188.0,148.0 Z" fill="#8C7D68" fill-opacity="0.22"/><path d="M 188.0,140.0 C 199.4,139.0 233.7,140.2 256.5,134.0 C 279.4,127.8 302.2,108.4 325.1,102.8 C 347.9,97.2 370.8,99.5 393.6,100.7 C 416.5,101.9 439.3,112.6 462.2,110.0 C 485.0,107.4 507.9,87.8 530.7,85.2 C 553.6,82.6 576.4,92.9 599.3,94.3 C 622.1,95.6 645.0,90.1 667.8,93.5 C 690.7,96.8 713.5,107.9 736.4,114.4 C 759.2,120.9 782.1,128.7 804.9,132.7 C 827.8,136.6 850.6,138.0 873.5,138.3 C 896.3,138.6 930.6,135.2 942.0,134.5" fill="none" stroke="#8C7D68" stroke-width="1.9"/><circle cx="530.7" cy="85.2" r="3.4" fill="#8C7D68"/><text x="172" y="144.0" text-anchor="end" class="viz-lbl">微信项目热浪</text><text x="956" y="144.0" text-anchor="start" class="viz-sub" fill="#8C7D68">2,969 份 · 6月峰 471 份</text></g><g class="ridge-row"><line x1="188" y1="206.0" x2="942" y2="206.0" class="swiss-rule"/><path d="M 188.0,204.4 C 199.4,204.0 233.7,211.9 256.5,201.6 C 279.4,191.2 302.2,144.2 325.1,142.5 C 347.9,140.9 370.8,187.8 393.6,191.8 C 416.5,195.7 439.3,172.8 462.2,166.4 C 485.0,160.0 507.9,152.9 530.7,153.4 C 553.6,153.8 576.4,168.6 599.3,169.0 C 622.1,169.5 645.0,154.6 667.8,155.8 C 690.7,157.1 713.5,172.5 736.4,176.7 C 759.2,181.0 782.1,178.0 804.9,181.4 C 827.8,184.8 850.6,198.9 873.5,197.1 C 896.3,195.4 930.6,175.3 942.0,171.0 L 942.0,206.0 L 188.0,206.0 Z" fill="#4A7499" fill-opacity="0.22"/><path d="M 188.0,204.4 C 199.4,204.0 233.7,211.9 256.5,201.6 C 279.4,191.2 302.2,144.2 325.1,142.5 C 347.9,140.9 370.8,187.8 393.6,191.8 C 416.5,195.7 439.3,172.8 462.2,166.4 C 485.0,160.0 507.9,152.9 530.7,153.4 C 553.6,153.8 576.4,168.6 599.3,169.0 C 622.1,169.5 645.0,154.6 667.8,155.8 C 690.7,157.1 713.5,172.5 736.4,176.7 C 759.2,181.0 782.1,178.0 804.9,181.4 C 827.8,184.8 850.6,198.9 873.5,197.1 C 896.3,195.4 930.6,175.3 942.0,171.0" fill="none" stroke="#4A7499" stroke-width="1.9"/><circle cx="325.1" cy="142.5" r="3.4" fill="#4A7499"/><text x="172" y="202.0" text-anchor="end" class="viz-lbl">语音灵感爆发</text><text x="956" y="202.0" text-anchor="start" class="viz-sub" fill="#4A7499">2,750 次 · 3月峰 486 次</text></g><g class="ridge-row"><line x1="188" y1="264.0" x2="942" y2="264.0" class="swiss-rule"/><path d="M 188.0,233.3 C 199.4,234.6 233.7,238.0 256.5,241.0 C 279.4,243.9 302.2,249.7 325.1,251.2 C 347.9,252.7 370.8,255.0 393.6,249.9 C 416.5,244.8 439.3,222.6 462.2,220.5 C 485.0,218.3 507.9,234.8 530.7,237.1 C 553.6,239.5 576.4,234.3 599.3,234.6 C 622.1,234.8 645.0,241.4 667.8,238.4 C 690.7,235.4 713.5,221.8 736.4,216.6 C 759.2,211.5 782.1,210.0 804.9,207.7 C 827.8,205.3 850.6,203.0 873.5,202.6 C 896.3,202.1 930.6,204.7 942.0,205.1 L 942.0,264.0 L 188.0,264.0 Z" fill="#1F4E79" fill-opacity="0.22"/><path d="M 188.0,233.3 C 199.4,234.6 233.7,238.0 256.5,241.0 C 279.4,243.9 302.2,249.7 325.1,251.2 C 347.9,252.7 370.8,255.0 393.6,249.9 C 416.5,244.8 439.3,222.6 462.2,220.5 C 485.0,218.3 507.9,234.8 530.7,237.1 C 553.6,239.5 576.4,234.3 599.3,234.6 C 622.1,234.8 645.0,241.4 667.8,238.4 C 690.7,235.4 713.5,221.8 736.4,216.6 C 759.2,211.5 782.1,210.0 804.9,207.7 C 827.8,205.3 850.6,203.0 873.5,202.6 C 896.3,202.1 930.6,204.7 942.0,205.1" fill="none" stroke="#1F4E79" stroke-width="1.9"/><circle cx="873.5" cy="202.6" r="3.4" fill="#1F4E79"/><text x="172" y="260.0" text-anchor="end" class="viz-lbl">满世界起飞频次</text><text x="956" y="260.0" text-anchor="start" class="viz-sub" fill="#1F4E79">75,000+ km · 秋冬最密</text></g><g class="ridge-row"><line x1="188" y1="322.0" x2="942" y2="322.0" class="swiss-rule"/><path d="M 188.0,310.5 C 199.4,308.1 233.7,301.1 256.5,296.4 C 279.4,291.7 302.2,284.2 325.1,282.3 C 347.9,280.4 370.8,284.7 393.6,284.9 C 416.5,285.1 439.3,284.9 462.2,283.6 C 485.0,282.3 507.9,277.8 530.7,277.2 C 553.6,276.6 576.4,281.0 599.3,279.8 C 622.1,278.5 645.0,271.7 667.8,269.5 C 690.7,267.4 713.5,268.0 736.4,267.0 C 759.2,265.9 782.1,263.5 804.9,263.1 C 827.8,262.7 850.6,265.3 873.5,264.4 C 896.3,263.5 930.6,259.1 942.0,258.0 L 942.0,322.0 L 188.0,322.0 Z" fill="#C84B31" fill-opacity="0.22"/><path d="M 188.0,310.5 C 199.4,308.1 233.7,301.1 256.5,296.4 C 279.4,291.7 302.2,284.2 325.1,282.3 C 347.9,280.4 370.8,284.7 393.6,284.9 C 416.5,285.1 439.3,284.9 462.2,283.6 C 485.0,282.3 507.9,277.8 530.7,277.2 C 553.6,276.6 576.4,281.0 599.3,279.8 C 622.1,278.5 645.0,271.7 667.8,269.5 C 690.7,267.4 713.5,268.0 736.4,267.0 C 759.2,265.9 782.1,263.5 804.9,263.1 C 827.8,262.7 850.6,265.3 873.5,264.4 C 896.3,263.5 930.6,259.1 942.0,258.0" fill="none" stroke="#C84B31" stroke-width="1.9"/><circle cx="942.0" cy="258.0" r="3.4" fill="#C84B31"/><text x="172" y="318.0" text-anchor="end" class="viz-lbl">AI造物与升级曲线</text><text x="956" y="318.0" text-anchor="start" class="viz-sub" fill="#C84B31">200 提交 · 论文 · 集群</text></g>
+      <line x1="942.0" y1="34" x2="942.0" y2="346" id="ridgeCursor" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3,3"/>
+      <rect x="153.7" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="0"/><rect x="222.3" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="1"/><rect x="290.8" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="2"/><rect x="359.4" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="3"/><rect x="427.9" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="4"/><rect x="496.5" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="5"/><rect x="565.0" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="6"/><rect x="633.5" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="7"/><rect x="702.1" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="8"/><rect x="770.6" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="9"/><rect x="839.2" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="10"/><rect x="907.7" y="34" width="68.5" height="312" fill="transparent" class="ridge-hit" data-idx="11"/>
+    </svg>
+        <div class="readout-bar">
+          <div><strong id="ridgeLabel">12月彩蛋</strong><span id="ridgeText">12月 · 大圆满收官：中国移动新加坡顺利验收、瑞士硕士论文定稿、清华硬核实验全部通关，顺手点亮 5 台 GB10 桌边超算！</span></div>
+          <span class="readout-hint">划动上方月份切换</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第二章 -->
+  <section class="act tinted" id="act-works">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>CHAPTER 02</b> 时间线拉开，先看最燃的主线剧情：怎么把大屏和 AI 玩成跨国真生意？</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">CHAPTER 02 · 造梦、开公司与高光现场</div>
+          <h2 class="act-h2">开公司、进鸟巢后台，<br/>把沉浸空间搬去东京和狮城</h2>
+        </div>
+        <p class="act-dek">
+          2027 元旦写下<strong>「智无定形，借万物而显」</strong>——说白了，就是想让冰冷的大屏和墙面“活过来”！这一年不仅拿下哈佛×清华黑客松亚军、挂证走进鸟巢舞美后台、把三折幕搬去日本展会并对接新加坡 Ross 国际生态，还在 <strong>9 月 11 日正式开办了自己的公司</strong>！
+        </p>
+      </div>
+
+      <div class="g-21 reveal">
+        <div>
+          <div class="diorama-stage">
+            <img src="assets/plates/diorama_02_studio.jpg" alt="空间 AI 造梦工坊 3D 微缩剖面"/>
+          </div>
+          <div class="plate-foot">
+            <span>MINIATURE WORLD 02 · 造梦工坊剖面图</span>
+            <span>左边：三面巨幕沉浸小屋 ↔ 右边：老板的创意实验室</span>
+          </div>
+        </div>
+        <div>
+          <div class="plaque-row" style="grid-template-columns:1fr; margin:0;">
+            <div class="plaque" style="border-right:none; border-bottom:0.5px solid var(--hairline);">
+              <div class="plaque-k">🎉 老板上线 · 2026.09.11</div>
+              <h3>「北京无界灵境」正式成立！</h3>
+              <p>从“给别人造梦”到“拥有自己的造梦工厂”！瞄准 AI 应用软件、数字文化创意、智能机器人与技术出海，独立创业的新篇章拉开序幕。</p>
+            </div>
+            <div class="plaque" style="border-right:none;">
+              <div class="plaque-k blue">🏆 全球领奖台 · 2026.04.10–11</div>
+              <h3>哈佛 × 清华黑客松 · 抱走亚军</h3>
+              <p>带队跨国 5 人组 <strong>MotionAgent</strong>，在哈佛健康系统创新实验室北京赛区一路过关斩将，直接拿下全场第二名！</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-gallery-head reveal">
+        <div class="sg-title">📸 造梦现场直击：从鸟巢红光舞美、机箱联调到东京欢呼与新加坡 Ross <span class="sg-pill">6 张真实瞬间</span></div>
+        <div class="sg-hint">点击照片可放大细看</div>
+      </div>
+      <div class="photo-grid-3 reveal">
+        <figure class="photo-card" data-lb="24" tabindex="0" role="button" aria-label="查看大图：北京 · 国家体育场鸟巢">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_birdnest.jpg" alt="北京 · 国家体育场鸟巢 - 挂上舞美工程证走进鸟巢后台，解锁年度神奇副本" style="object-position:50% 30%;"/>
+        <span class="pc-loc red">📍 北京 · 国家体育场鸟巢</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.06.14</span>
+        <span class="pc-text">挂上舞美工程证走进鸟巢后台，解锁年度神奇副本</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="25" tabindex="0" role="button" aria-label="查看大图：北京 · 鸟巢舞美震撼现场">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_birdnest_stage.jpg" alt="北京 · 鸟巢舞美震撼现场 - 满场赤红光束与巨幕舞美同步点亮，身临其境直接燃到起鸡皮疙瘩！" style="object-position:50% 38%;"/>
+        <span class="pc-loc red">📍 北京 · 鸟巢舞美震撼现场</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.06.14</span>
+        <span class="pc-text">满场赤红光束与巨幕舞美同步点亮，身临其境直接燃到起鸡皮疙瘩！</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="8" tabindex="0" role="button" aria-label="查看大图：北京 · AI 共进会">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_aiconf.jpg" alt="北京 · AI 共进会 - 核心伙伴 AI 共进会全场满座，把技术讲给更多人听" style="object-position:50% 45%;"/>
+        <span class="pc-loc blue">📍 北京 · AI 共进会</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.04.17</span>
+        <span class="pc-text">核心伙伴 AI 共进会全场满座，把技术讲给更多人听</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="36" tabindex="0" role="button" aria-label="查看大图：项目现场 · 联调瞬间">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_debug.jpg" alt="项目现场 · 联调瞬间 - 围在机箱旁死磕联调——酷炫大屏背后最真实的日常" style="object-position:50% 42%;"/>
+        <span class="pc-loc">📍 项目现场 · 联调瞬间</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.10.14</span>
+        <span class="pc-text">围在机箱旁死磕联调——酷炫大屏背后最真实的日常</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="39" tabindex="0" role="button" aria-label="查看大图：日本 · AVIX 沉浸展台">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_japan_expo.jpg" alt="日本 · AVIX 沉浸展台 - 4608×1024 三折幕完美点亮，中日团队在展台前开心比耶！" style="object-position:50% 42%;"/>
+        <span class="pc-loc red">📍 日本 · AVIX 沉浸展台</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.11.19</span>
+        <span class="pc-text">4608×1024 三折幕完美点亮，中日团队在展台前开心比耶！</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="41" tabindex="0" role="button" aria-label="查看大图：新加坡 · Ross 国际生态">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_ross_sg.jpg" alt="新加坡 · Ross 国际生态 - 打卡 Ross Video 新加坡总部！和亚太国际伙伴同框交流空间播控" style="object-position:50% 45%;"/>
+        <span class="pc-loc blue">📍 新加坡 · Ross 国际生态</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.11.27</span>
+        <span class="pc-text">打卡 Ross Video 新加坡总部！和亚太国际伙伴同框交流空间播控</span>
+      </figcaption>
+    </figure>
+      </div>
+
+      <div class="viz-block reveal" style="margin-top: 38px; border-top: 0.5px solid var(--hairline-strong); padding-top: 34px;">
+        <div class="viz-head">
+          <h3 class="viz-title">转一转 2026 成就大转盘（30 个超酷成就，划哪看哪！）</h3>
+          <span class="viz-meta">三层旭日风味轮 · 悬停或点击任意花瓣</span>
+        </div>
+        <div style="max-width:940px; margin:0 auto;">
+          <svg viewBox="0 0 980 740" class="viz-svg" id="sunburstSvg" aria-label="2026 全景成就风味轮">
+      <path d="M 490.58,224.00 A 146,146 0 0,1 622.38,431.58 L 564.35,404.58 A 82,82 0 0,0 490.33,288.00 Z" fill="#1F4E79" class="sb-arc" data-title="造梦与创业" data-detail="2026 年度核心乐章 · 占全年故事权重 32%"/><text x="586.2" y="308.9" text-anchor="middle" dominant-baseline="middle" transform="rotate(57.6 586.2 308.9)" class="sb-lbl-in">造梦与创业</text><path d="M 490.84,160.00 A 210,210 0 0,1 689.89,305.62 L 630.87,324.63 A 148,148 0 0,0 490.59,222.00 Z" fill="#2D608C" class="sb-arc" data-title="造梦与创业 · 开公司与出海" data-detail="这里藏着 6 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="595.1" y="226.3" text-anchor="middle" dominant-baseline="middle" transform="rotate(36.2 595.1 226.3)" class="sb-lbl-mid">开公司与出海</text><path d="M 491.06,104.00 A 266,266 0 0,1 552.62,111.48 L 539.91,163.96 A 212,212 0 0,0 490.85,158.00 Z" fill="#2D608C" fill-opacity="0.88" class="sb-arc leaf" data-title="无界灵境成立" data-detail="2026.09.11 正式成立「北京无界灵境智能科技有限公司」，拥有了自己的独立公司！"/><text x="523.3" y="96.0" text-anchor="start" dominant-baseline="middle" transform="rotate(-83.1 523.3 96.0)" class="sb-lbl-out">无界灵境成立</text><path d="M 554.69,111.99 A 266,266 0 0,1 617.83,136.73 L 591.88,184.08 A 212,212 0 0,0 541.56,164.36 Z" fill="#2D608C" fill-opacity="0.74" class="sb-arc leaf" data-title="新加坡 SSMC" data-detail="3 赴狮城，把晶圆厂数字孪生与 SISMAN v5 稳稳交付，还顺路打卡了 Google 总部！"/><text x="590.7" y="113.0" text-anchor="start" dominant-baseline="middle" transform="rotate(-68.6 590.7 113.0)" class="sb-lbl-out">新加坡 SSMC</text><path d="M 619.69,137.76 A 266,266 0 0,1 661.16,166.38 L 626.41,207.72 A 212,212 0 0,0 593.36,184.90 Z" fill="#2D608C" fill-opacity="0.60" class="sb-arc leaf" data-title="中国移动新加坡" data-detail="12 月顺利拿到中国移动国际(新加坡)光显系统竣工验收，年底一颗定心丸。"/><text x="646.8" y="142.9" text-anchor="start" dominant-baseline="middle" transform="rotate(-55.4 646.8 142.9)" class="sb-lbl-out">中国移动新加坡</text><path d="M 662.78,167.76 A 266,266 0 0,1 701.42,208.58 L 658.50,241.35 A 212,212 0 0,0 627.71,208.82 Z" fill="#2D608C" fill-opacity="0.88" class="sb-arc leaf" data-title="日本三折幕" data-detail="2 赴东京千叶，4608×1024 三折幕 28 项测试全绿，中日团队在展台前开心大合照！"/><text x="690.4" y="180.3" text-anchor="start" dominant-baseline="middle" transform="rotate(-43.4 690.4 180.3)" class="sb-lbl-out">日本三折幕</text><path d="M 702.71,210.27 A 266,266 0 0,1 726.39,248.03 L 678.40,272.79 A 212,212 0 0,0 659.52,242.70 Z" fill="#2D608C" fill-opacity="0.74" class="sb-arc leaf" data-title="鸟巢舞美副本" data-detail="6 月挂着「舞美工程·尹泽」工作证走进国家体育场鸟巢后台，解锁年度梦幻副本！"/><text x="723.8" y="223.3" text-anchor="start" dominant-baseline="middle" transform="rotate(-32.1 723.8 223.3)" class="sb-lbl-out">鸟巢舞美副本</text><path d="M 727.36,249.93 A 266,266 0 0,1 743.19,288.46 L 691.79,305.01 A 212,212 0 0,0 679.17,274.30 Z" fill="#2D608C" fill-opacity="0.60" class="sb-arc leaf" data-title="Ross 国际生态" data-detail="携手加拿大 Ross Video / ExT Vertex，把 ZBrain 场馆控制推向国际舞台。"/><text x="745.3" y="265.1" text-anchor="start" dominant-baseline="middle" transform="rotate(-22.3 745.3 265.1)" class="sb-lbl-out">Ross 国际生态</text><path d="M 690.40,307.23 A 210,210 0 0,1 680.41,458.57 L 624.19,432.42 A 148,148 0 0,0 631.23,325.76 Z" fill="#487BA3" class="sb-arc" data-title="造梦与创业 · 空间魔法屋" data-detail="这里藏着 4 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="667.6" y="381.7" text-anchor="middle" dominant-baseline="middle" transform="rotate(-86.2 667.6 381.7)" class="sb-lbl-mid">空间魔法屋</text><path d="M 743.84,290.49 A 266,266 0 0,1 754.88,345.60 L 701.11,350.55 A 212,212 0 0,0 692.31,306.63 Z" fill="#487BA3" fill-opacity="0.88" class="sb-arc leaf" data-title="Screen Buddy" data-detail="一路迭代到 v10 的空间显示智能体总纲，让整面大屏听懂你的话。"/><text x="760.6" y="315.8" text-anchor="start" dominant-baseline="middle" transform="rotate(-11.3 760.6 315.8)" class="sb-lbl-out">Screen Buddy</text><path d="M 755.06,347.71 A 266,266 0 0,1 754.19,401.01 L 700.55,394.71 A 212,212 0 0,0 701.25,352.24 Z" fill="#487BA3" fill-opacity="0.74" class="sb-arc leaf" data-title="多面 CAVE 剧场" data-detail="从北京六面仿真、哈尔滨巨幕到辽宁文旅八站 60fps 丝滑上屏！"/><text x="766.0" y="374.5" text-anchor="start" dominant-baseline="middle" transform="rotate(0.9 766.0 374.5)" class="sb-lbl-out">多面 CAVE 剧场</text><path d="M 753.93,403.12 A 266,266 0 0,1 745.52,443.92 L 693.65,428.91 A 212,212 0 0,0 700.35,396.40 Z" fill="#487BA3" fill-opacity="0.60" class="sb-arc leaf" data-title="五面屏疗愈舱" data-detail="12.31 交付的压轴温柔项目：用五面屏幕+声景打造情绪心理疗愈空间。"/><text x="760.3" y="425.7" text-anchor="start" dominant-baseline="middle" transform="rotate(11.6 760.3 425.7)" class="sb-lbl-out">五面屏疗愈舱</text><path d="M 744.92,445.96 A 266,266 0 0,1 731.18,482.19 L 682.22,459.41 A 212,212 0 0,0 693.17,430.54 Z" fill="#487BA3" fill-opacity="0.88" class="sb-arc leaf" data-title="牛黄离线神器" data-detail="把 22GB 离线包塞进小盒子，哪怕现场断网也绝不白屏翻车！"/><text x="748.1" y="467.9" text-anchor="start" dominant-baseline="middle" transform="rotate(20.8 748.1 467.9)" class="sb-lbl-out">牛黄离线神器</text><path d="M 621.88,432.63 A 146,146 0 0,1 424.10,500.28 L 452.98,443.17 A 82,82 0 0,0 564.07,405.18 Z" fill="#C84B31" class="sb-arc" data-title="独立作品与算力" data-detail="2026 年度核心乐章 · 占全年故事权重 26%"/><text x="526.9" y="477.9" text-anchor="middle" dominant-baseline="middle" transform="rotate(-18.9 526.9 477.9)" class="sb-lbl-in">独立作品与算力</text><path d="M 679.69,460.09 A 210,210 0 0,1 479.31,579.73 L 482.47,517.81 A 148,148 0 0,0 623.69,433.49 Z" fill="#D4644B" class="sb-arc" data-title="独立作品与算力 · 好玩的产品们" data-detail="这里藏着 6 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="581.2" y="522.8" text-anchor="middle" dominant-baseline="middle" transform="rotate(-30.8 581.2 522.8)" class="sb-lbl-mid">好玩的产品们</text><path d="M 730.28,484.11 A 266,266 0 0,1 697.33,536.65 L 655.24,502.82 A 212,212 0 0,0 681.50,460.95 Z" fill="#D4644B" fill-opacity="0.88" class="sb-arc leaf" data-title="智显训战中心" data-detail="全年最忙 #1 仓库（63 次提交），撑起 22 期全国伙伴 AI 训战营！"/><text x="723.8" y="516.7" text-anchor="start" dominant-baseline="middle" transform="rotate(32.1 723.8 516.7)" class="sb-lbl-out">智显训战中心</text><path d="M 695.99,538.30 A 266,266 0 0,1 656.03,577.82 L 622.32,535.63 A 212,212 0 0,0 654.17,504.13 Z" fill="#D4644B" fill-opacity="0.74" class="sb-arc leaf" data-title="绘廊 HuiLang" data-detail="自己用 Three.js 搭的 3D 画廊，还附带自研的 Aurora AI 作曲小引擎！"/><text x="684.1" y="566.2" text-anchor="start" dominant-baseline="middle" transform="rotate(45.3 684.1 566.2)" class="sb-lbl-out">绘廊 HuiLang</text><path d="M 654.36,579.15 A 266,266 0 0,1 617.13,603.65 L 591.32,556.22 A 212,212 0 0,0 620.99,536.69 Z" fill="#D4644B" fill-opacity="0.60" class="sb-arc leaf" data-title="YourBestAI" data-detail="每天上午 10:00 准时投喂 33 条全球前沿 AI 早报的个人情报雷达。"/><text x="641.8" y="600.5" text-anchor="start" dominant-baseline="middle" transform="rotate(56.6 641.8 600.5)" class="sb-lbl-out">YourBestAI</text><path d="M 615.26,604.66 A 266,266 0 0,1 571.54,623.19 L 554.99,571.79 A 212,212 0 0,0 589.83,557.02 Z" fill="#D4644B" fill-opacity="0.88" class="sb-arc leaf" data-title="白同学投研" data-detail="帮投研做的数据工作台 + WorkBuddy 画布 + 情绪小伙伴 Mood Buddy。"/><text x="597.7" y="624.1" text-anchor="start" dominant-baseline="middle" transform="rotate(67.0 597.7 624.1)" class="sb-lbl-out">白同学投研</text><path d="M 569.51,623.84 A 266,266 0 0,1 520.22,634.28 L 514.08,580.63 A 212,212 0 0,0 553.37,572.31 Z" fill="#D4644B" fill-opacity="0.74" class="sb-arc leaf" data-title="OpenClaw 管家" data-detail="284 次自动跑腿：每天早报、小红书自动发文、ClawCare 贴心提醒。"/><text x="547.2" y="640.0" text-anchor="start" dominant-baseline="middle" transform="rotate(78.0 547.2 640.0)" class="sb-lbl-out">OpenClaw 管家</text><path d="M 518.10,634.51 A 266,266 0 0,1 476.46,635.66 L 479.21,581.73 A 212,212 0 0,0 512.40,580.81 Z" fill="#D4644B" fill-opacity="0.60" class="sb-arc leaf" data-title="语音球/桥邮" data-detail="魔改 ZCode 语音球、BridgePost、跑步教练 Stride-Coach 各种好玩实验。"/><text x="497.6" y="645.9" text-anchor="start" dominant-baseline="middle" transform="rotate(88.4 497.6 645.9)" class="sb-lbl-out">语音球/桥邮</text><path d="M 477.63,579.64 A 210,210 0 0,1 395.21,557.39 L 423.19,502.06 A 148,148 0 0,0 481.28,517.74 Z" fill="#DF816B" class="sb-arc" data-title="独立作品与算力 · 桌边小超算" data-detail="这里藏着 2 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="443.6" y="541.9" text-anchor="middle" dominant-baseline="middle" transform="rotate(15.1 443.6 541.9)" class="sb-lbl-mid">桌边小超算</text><path d="M 474.34,635.54 A 266,266 0 0,1 410.49,623.84 L 426.63,572.31 A 212,212 0 0,0 477.52,581.63 Z" fill="#DF816B" fill-opacity="0.88" class="sb-arc leaf" data-title="5×GB10 集群" data-detail="年底压轴大玩具！5 台 GB10 + 200G 光交换，攒出 605 GiB 统一内存！"/><text x="440.2" y="641.5" text-anchor="end" dominant-baseline="middle" transform="rotate(280.4 440.2 641.5)" class="sb-lbl-out">5×GB10 集群</text><path d="M 408.46,623.19 A 266,266 0 0,1 369.93,607.36 L 394.30,559.17 A 212,212 0 0,0 425.01,571.79 Z" fill="#DF816B" fill-opacity="0.74" class="sb-arc leaf" data-title="AI 战队大本营" data-detail="本地跑 gemma4 + 427 次 Antigravity + 125 次 Codex 的火力基地。"/><text x="385.1" y="625.3" text-anchor="end" dominant-baseline="middle" transform="rotate(292.3 385.1 625.3)" class="sb-lbl-out">AI 战队大本营</text><path d="M 423.06,499.75 A 146,146 0 0,1 355.66,312.82 L 414.55,337.88 A 82,82 0 0,0 452.40,442.87 Z" fill="#386150" class="sb-arc" data-title="清华×瑞士升级" data-detail="2026 年度核心乐章 · 占全年故事权重 24%"/><text x="382.8" y="408.7" text-anchor="middle" dominant-baseline="middle" transform="rotate(70.2 382.8 408.7)" class="sb-lbl-in">清华×瑞士升级</text><path d="M 393.71,556.62 A 210,210 0 0,1 284.73,414.33 L 345.34,401.24 A 148,148 0 0,0 422.14,501.52 Z" fill="#4C7A67" class="sb-arc" data-title="清华×瑞士升级 · 清华 AI 通关" data-detail="这里藏着 4 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="348.7" y="478.2" text-anchor="middle" dominant-baseline="middle" transform="rotate(52.6 348.7 478.2)" class="sb-lbl-mid">清华 AI 通关</text><path d="M 368.03,606.39 A 266,266 0 0,1 321.09,575.48 L 355.38,533.77 A 212,212 0 0,0 392.79,558.40 Z" fill="#4C7A67" fill-opacity="0.88" class="sb-arc leaf" data-title="驭风计划双班" data-detail="6.29 零基础班 + 8.10 NLP 班双线跟读，把 AI 底层功课系统补了个透！"/><text x="338.2" y="600.5" text-anchor="end" dominant-baseline="middle" transform="rotate(303.4 338.2 600.5)" class="sb-lbl-out">驭风计划双班</text><path d="M 319.45,574.13 A 266,266 0 0,1 276.82,529.09 L 320.10,496.79 A 212,212 0 0,0 354.07,532.69 Z" fill="#4C7A67" fill-opacity="0.74" class="sb-arc leaf" data-title="深度学习五连击" data-detail="手写神经网络 98.65%、M5 跑 CNN 85.94%、MRI 分割 91.29%、交通识别 +81.4%！"/><text x="289.6" y="559.7" text-anchor="end" dominant-baseline="middle" transform="rotate(316.6 289.6 559.7)" class="sb-lbl-out">深度学习五连击</text><path d="M 275.55,527.38 A 266,266 0 0,1 248.48,481.47 L 297.51,458.84 A 212,212 0 0,0 319.09,495.43 Z" fill="#4C7A67" fill-opacity="0.60" class="sb-arc leaf" data-title="机器学习六实战" data-detail="硬手写集成算法干翻 5.7 万条评论（AUC 0.82），还有英雄联盟、车牌等 5 场实战。"/><text x="252.3" y="510.2" text-anchor="end" dominant-baseline="middle" transform="rotate(329.5 252.3 510.2)" class="sb-lbl-out">机器学习六实战</text><path d="M 247.60,479.53 A 266,266 0 0,1 229.99,426.15 L 282.78,414.75 A 212,212 0 0,0 296.81,457.30 Z" fill="#4C7A67" fill-opacity="0.88" class="sb-arc leaf" data-title="哈佛×清华亚军" data-detail="4 月带领跨国 5 人组 MotionAgent 斩获哈佛健康系统 AI 黑客松亚军！"/><text x="227.9" y="456.4" text-anchor="end" dominant-baseline="middle" transform="rotate(341.7 227.9 456.4)" class="sb-lbl-out">哈佛×清华亚军</text><path d="M 284.38,412.69 A 210,210 0 0,1 296.78,287.75 L 353.82,312.04 A 148,148 0 0,0 345.09,400.09 Z" fill="#689482" class="sb-arc" data-title="清华×瑞士升级 · 瑞士 UMEF 读硕" data-detail="这里藏着 3 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="312.9" y="352.4" text-anchor="middle" dominant-baseline="middle" transform="rotate(275.7 312.9 352.4)" class="sb-lbl-mid">瑞士 UMEF 读硕</text><path d="M 229.55,424.07 A 266,266 0 0,1 224.34,356.46 L 278.27,359.21 A 212,212 0 0,0 282.43,413.10 Z" fill="#689482" fill-opacity="0.88" class="sb-arc leaf" data-title="3DGS 硕士论文" data-detail="专治三面 LED 折角画面歪曲，畸变直降 36.85%、画质 0.996，全英答辩拿捏！"/><text x="214.8" y="391.2" text-anchor="end" dominant-baseline="middle" transform="rotate(355.6 214.8 391.2)" class="sb-lbl-out">3DGS 硕士论文</text><path d="M 224.46,354.34 A 266,266 0 0,1 232.18,304.54 L 284.52,317.83 A 212,212 0 0,0 278.37,357.52 Z" fill="#689482" fill-opacity="0.74" class="sb-arc leaf" data-title="8 门国际大课" data-detail="跟着前联合国 CISO、英国 AI 顾问、SKEMA 教授修完 8 门全英硕士课。"/><text x="217.3" y="327.7" text-anchor="end" dominant-baseline="middle" transform="rotate(368.8 217.3 327.7)" class="sb-lbl-out">8 门国际大课</text><path d="M 232.71,302.48 A 266,266 0 0,1 245.25,265.82 L 294.94,286.97 A 212,212 0 0,0 284.94,316.19 Z" fill="#689482" fill-opacity="0.60" class="sb-arc leaf" data-title="14 份研报与演讲" data-detail="精读斯坦福 HAI 等 14 份前沿报告，还去长江商学院和清华晨跑队开讲！"/><text x="228.9" y="280.7" text-anchor="end" dominant-baseline="middle" transform="rotate(378.9 228.9 280.7)" class="sb-lbl-out">14 份研报与演讲</text><path d="M 356.13,311.75 A 146,146 0 0,1 489.42,224.00 L 489.67,288.00 A 82,82 0 0,0 414.81,337.28 Z" fill="#8C7456" class="sb-arc" data-title="奔跑·远行·音乐" data-detail="2026 年度核心乐章 · 占全年故事权重 19%"/><text x="427.3" y="274.8" text-anchor="middle" dominant-baseline="middle" transform="rotate(326.6 427.3 274.8)" class="sb-lbl-in">奔跑·远行·音乐</text><path d="M 297.44,286.21 A 210,210 0 0,1 412.60,174.78 L 435.45,232.42 A 148,148 0 0,0 354.29,310.95 Z" fill="#A38B6C" class="sb-arc" data-title="奔跑·远行·音乐 · 暴汗与 44 城" data-detail="这里藏着 4 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="366.2" y="242.1" text-anchor="middle" dominant-baseline="middle" transform="rotate(315.9 366.2 242.1)" class="sb-lbl-mid">暴汗与 44 城</text><path d="M 246.09,263.87 A 266,266 0 0,1 273.84,214.99 L 317.72,246.45 A 212,212 0 0,0 295.61,285.41 Z" fill="#A38B6C" fill-opacity="0.88" class="sb-arc leaf" data-title="高德环球旅行家" data-detail="一年去过 4 个海外国家（北京前 2%）、306 天在路上、打卡 44 座城！"/><text x="250.0" y="233.8" text-anchor="end" dominant-baseline="middle" transform="rotate(389.6 250.0 233.8)" class="sb-lbl-out">高德环球旅行家</text><path d="M 275.08,213.26 A 266,266 0 0,1 304.27,179.58 L 341.98,218.23 A 212,212 0 0,0 318.71,245.08 Z" fill="#A38B6C" fill-opacity="0.74" class="sb-arc leaf" data-title="航旅里程王" data-detail="21 趟航班超越 97.77% 同龄人，加上国际航段狂飞 75,000+ 公里！"/><text x="281.4" y="189.3" text-anchor="end" dominant-baseline="middle" transform="rotate(400.9 281.4 189.3)" class="sb-lbl-out">航旅里程王</text><path d="M 305.80,178.10 A 266,266 0 0,1 350.23,143.68 L 378.61,189.62 A 212,212 0 0,0 343.19,217.06 Z" fill="#A38B6C" fill-opacity="0.60" class="sb-arc leaf" data-title="双全马 + 越山向海" data-detail="香港 3:58:49 破四、六盘水家乡全马、崇礼越山向海开香槟，全年 866 km！"/><text x="321.0" y="151.8" text-anchor="end" dominant-baseline="middle" transform="rotate(412.2 321.0 151.8)" class="sb-lbl-out">双全马 + 越山向海</text><path d="M 352.05,142.57 A 266,266 0 0,1 391.96,122.73 L 411.86,172.93 A 212,212 0 0,0 380.05,188.74 Z" fill="#A38B6C" fill-opacity="0.88" class="sb-arc leaf" data-title="泳池四破纪录" data-detail="单次畅游 4,200 米，一口气刷新 4 项游泳 PR，铁人三项的底子焊牢了！"/><text x="367.1" y="122.9" text-anchor="end" dominant-baseline="middle" transform="rotate(423.6 367.1 122.9)" class="sb-lbl-out">泳池四破纪录</text><path d="M 414.16,174.17 A 210,210 0 0,1 489.16,160.00 L 489.41,222.00 A 148,148 0 0,0 436.55,231.99 Z" fill="#B9A386" class="sb-arc" data-title="奔跑·远行·音乐 · 声景与老友" data-detail="这里藏着 2 个超酷的 2026 真实成就，划到外圈逐个拆盲盒！"/><text x="457.0" y="195.1" text-anchor="middle" dominant-baseline="middle" transform="rotate(349.3 457.0 195.1)" class="sb-lbl-mid">声景与老友</text><path d="M 393.94,121.95 A 266,266 0 0,1 442.44,108.29 L 452.10,161.42 A 212,212 0 0,0 413.44,172.31 Z" fill="#B9A386" fill-opacity="0.88" class="sb-arc leaf" data-title="网易云十年陪伴" data-detail="十年 2,956 天！今年听歌 220 小时，最爱《冬日轻雪》和钢琴大师三人组。"/><text x="415.2" y="104.3" text-anchor="end" dominant-baseline="middle" transform="rotate(434.3 415.2 104.3)" class="sb-lbl-out">网易云十年陪伴</text><path d="M 444.54,107.91 A 266,266 0 0,1 488.94,104.00 L 489.15,158.00 A 212,212 0 0,0 453.77,161.12 Z" fill="#B9A386" fill-opacity="0.74" class="sb-arc leaf" data-title="烟火与清醒瞬间" data-detail="云南菌锅、深圳夜宵、好友围圈大笑，以及留给自己放空的 Green Day！"/><text x="465.8" y="95.1" text-anchor="end" dominant-baseline="middle" transform="rotate(445.0 465.8 95.1)" class="sb-lbl-out">烟火与清醒瞬间</text>
+      <circle cx="490" cy="370" r="78" fill="var(--bg)"/>
+      <text x="490" y="362" text-anchor="middle" class="sb-center-num">2026</text>
+      <text x="490" y="382" text-anchor="middle" class="sb-center-sub">30 MOMENTS · 4 TRACKS</text>
+    </svg>
+        </div>
+        <div class="readout-bar">
+          <div><strong id="sbTitle">无界灵境成立</strong><span id="sbDetail">把鼠标划到转盘的任意一片花瓣上，拆开 30 个 2026 真实成就盲盒！</span></div>
+          <span class="readout-hint">30 个真实战利品</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第三章 -->
+  <section class="act" id="act-acad">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>CHAPTER 03</b> 搞定了公司和海外展台，以为会歇会儿？并没有——又跑回教室升级去了！</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">CHAPTER 03 · 清华 × 瑞士硕士打怪之路</div>
+          <h2 class="act-h2">三月还在记入门笔记，<br/>年底已经写完 3D 硕士论文</h2>
+        </div>
+        <p class="act-dek">
+          这一年最离谱的“爽文进度条”藏在书包里：年初打卡港大红砖墙、乖乖听课记命令，五月就上台接过<strong>瑞士 UMEF 应用人工智能硕士</strong>录取书，夏天连追<strong>清华「驭风计划」双班 + 11 场硬核实验</strong>，年底甚至把自己做大屏遇到的画面变形难题，直接写成了全英答辩的硕士论文！
+        </p>
+      </div>
+
+      <div class="story-gallery-head reveal" style="margin-top:0; border-top:none; padding-top:0;">
+        <div class="sg-title">🎓 重返校园四部曲：从香港大学、阶梯课堂到台上接 Offer <span class="sg-pill">4 张真实瞬间</span></div>
+        <div class="sg-hint">2026.01 → 2026.05 真实进化</div>
+      </div>
+      <div class="photo-grid-4 reveal" style="margin-bottom:42px;">
+        <figure class="photo-card" data-lb="2" tabindex="0" role="button" aria-label="查看大图：香港 · 香港大学红砖墙">
+      <div class="pc-frame ar-43">
+        <img src="assets/photos/p_hku_wall.jpg" alt="香港 · 香港大学红砖墙 - 跑完港马顺路打卡港大经典红砖墙，暖橘灯光映出年初的好心情" style="object-position:50% 42%;"/>
+        <span class="pc-loc red">📍 香港 · 香港大学红砖墙</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.01.19</span>
+        <span class="pc-text">跑完港马顺路打卡港大经典红砖墙，暖橘灯光映出年初的好心情</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="4" tabindex="0" role="button" aria-label="查看大图：北京 · AI 前沿现场">
+      <div class="pc-frame ar-43">
+        <img src="assets/photos/p_cr_talk.jpg" alt="北京 · AI 前沿现场 - 年初就在现场追「AI 原生宇宙」，年底自己成了造宇宙的人" style="object-position:50% 46%;"/>
+        <span class="pc-loc">📍 北京 · AI 前沿现场</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.02.28</span>
+        <span class="pc-text">年初就在现场追「AI 原生宇宙」，年底自己成了造宇宙的人</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="5" tabindex="0" role="button" aria-label="查看大图：北京 · 高校课堂">
+      <div class="pc-frame ar-43">
+        <img src="assets/photos/p_classroom.jpg" alt="北京 · 高校课堂 - 重新坐进阶梯教室听课记笔记，越学越觉得世界真大" style="object-position:50% 48%;"/>
+        <span class="pc-loc blue">📍 北京 · 高校课堂</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.03.23</span>
+        <span class="pc-text">重新坐进阶梯教室听课记笔记，越学越觉得世界真大</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="21" tabindex="0" role="button" aria-label="查看大图：瑞士 UMEF 开学典礼">
+      <div class="pc-frame ar-43">
+        <img src="assets/photos/p_umef_offer.jpg" alt="瑞士 UMEF 开学典礼 - 正式接过应用人工智能硕士录取书，开启一边打仗一边读书的一年" style="object-position:50% 24%;"/>
+        <span class="pc-loc red">📍 瑞士 UMEF 开学典礼</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.30</span>
+        <span class="pc-text">正式接过应用人工智能硕士录取书，开启一边打仗一边读书的一年</span>
+      </figcaption>
+    </figure>
+      </div>
+
+      <div class="g-12 reveal" style="margin-bottom:42px;">
+        <div>
+          <div class="diorama-stage">
+            <img src="assets/plates/diorama_03_tower.jpg" alt="三层知识升级之塔 3D 微缩模型"/>
+          </div>
+          <div class="plate-foot">
+            <span>MINIATURE WORLD 03 · 知识升级塔</span>
+            <span>一楼打地基 → 二楼炼模型 → 顶楼玩转 3D 光学棱镜</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="viz-head" style="margin-bottom:8px;">
+            <h3 class="viz-title">清华 AI 闯关成绩单（驭风双班 + 11 次实战）</h3>
+            <span class="viz-meta">全是自己跑出来的硬战绩</span>
+          </div>
+          <div class="table-wrap"><table class="swiss-table">
+            <thead><tr><th>闯关副本</th><th>干了件什么酷事</th><th class="num">战绩</th></tr></thead>
+            <tbody>
+              <tr><td>驭风计划双班</td><td>6.29 零基础班 + 8.10 NLP 班双线跟读，系统补齐 AI 功底</td><td class="num">双班打通</td></tr>
+              <tr><td>手写神经网络</td><td>不靠大框架，纯手工搭神经网络识别数字，误差小到忽略不计</td><td class="num">98.65% 准</td></tr>
+              <tr><td>Mac 炼 13 层图</td><td>用自己电脑的 M5 芯片亲自跑 13 层视觉网络并做对比实验</td><td class="num">85.94% 准</td></tr>
+              <tr><td>脑部 MRI 分割</td><td>跑了 12 组医学图像实验，还意外抓出一个隐蔽算法坑</td><td class="num red">91.29% 准</td></tr>
+              <tr><td>交通小目标识别</td><td>给检测模型装上放大镜 + 拿 Gemini 大模型同台 PK</td><td class="num red">+81.4% 暴涨</td></tr>
+              <tr><td>评论大战 &amp; 5 实战</td><td>手写集成算法扫荡 5.7 万条评论，外加英雄联盟/车牌等 5 关</td><td class="num">6/6 全通</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="g-2 reveal" style="border-top:0.5px solid var(--hairline-strong); padding-top:32px; align-items:center;">
+        <div>
+          <div class="viz-meta" style="color:var(--accent); margin-bottom:6px;">🇨🇭 瑞士 UMEF 硕士压轴之作 · 说人话版</div>
+          <h3 class="viz-title" style="font-size:1.48rem; margin-bottom:10px;">给“三面大屏魔法屋”装上防歪曲外挂</h3>
+          <p style="font-size:13.8px; color:var(--ink-2); margin-bottom:16px;">
+            平时走进三面 LED 裸眼 3D 小屋，只要一走动歪头，墙角画面就容易拉长穿帮。把一线踩过的坑写成硕士论文——加了一道巧妙的“深度天花板”，<strong>歪头看画面撕裂直降 36.85%，正眼看几乎 99.6% 还原</strong>，还用全英文做完答辩！
+          </p>
+          <div class="table-wrap"><table class="swiss-table">
+            <thead><tr><th>国际硕士大课</th><th>带你升级的大神导师</th><th class="num">状态</th></tr></thead>
+            <tbody>
+              <tr><td>物联网与机器人</td><td>Prof. Phani Sripada（前联合国 / 摩根大通信息安全官）</td><td class="num">通关</td></tr>
+              <tr><td>强化学习与优化</td><td>Prof. Kainat Rizwan（英国 AI 架构顾问）</td><td class="num">通关</td></tr>
+              <tr><td>AI 伦理与商业</td><td>Prof. Carol Abi Haddad + 其余 5 门核心 &amp; 14 份顶刊研报</td><td class="num">8/8 全修</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div>
+          <svg viewBox="0 0 540 230" class="viz-svg" aria-label="三面LED魔法屋防歪曲示意图">
+      <path d="M 78,94 Q 186,10 294,94" fill="none" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="186" y="20" text-anchor="middle" class="viz-sub">原本容易“穿帮”的 35–55m 无限深景</text>
+      <path d="M 78,94 Q 186,68 294,94" fill="none" stroke="#1F4E79" stroke-width="2"/>
+      <text x="186" y="66" text-anchor="middle" class="viz-callout-blue">魔法防变形上限：3.12 米</text>
+      <polyline points="78,198 78,94 294,94 294,198" fill="rgba(31,78,121,0.08)" stroke="var(--ink)" stroke-width="1.8"/>
+      <rect x="104" y="138" width="164" height="50" fill="none" stroke="var(--hairline-strong)" stroke-dasharray="3,3"/>
+      <line x1="154" y1="160" x2="132" y2="94" stroke="#C84B31" stroke-width="1.2"/>
+      <line x1="232" y1="160" x2="132" y2="94" stroke="#1F4E79" stroke-width="1.2" stroke-dasharray="3,2"/>
+      <circle cx="154" cy="160" r="4" fill="#C84B31"/>
+      <text x="154" y="178" text-anchor="middle" class="viz-sub">站正中看</text>
+      <circle cx="232" cy="160" r="4" fill="#1F4E79"/>
+      <text x="232" y="178" text-anchor="middle" class="viz-sub">歪头走动看</text>
+      <text x="68" y="150" text-anchor="end" class="viz-sub">左墙</text>
+      <text x="304" y="150" text-anchor="start" class="viz-sub">右墙</text>
+      <text x="186" y="218" text-anchor="middle" class="viz-sub">三面直显 LED 沉浸小屋</text>
+      <g transform="translate(348, 28)">
+        <line x1="0" y1="0" x2="182" y2="0" stroke="var(--hairline-strong)" stroke-width="0.75"/>
+        <text x="0" y="20" class="viz-sub">歪头看画面撕裂直降</text>
+        <text x="0" y="46" class="ft-big-num" fill="#C84B31">−36.85%</text>
+        <line x1="0" y1="60" x2="182" y2="60" stroke="var(--hairline)" stroke-width="0.75"/>
+        <text x="0" y="80" class="viz-sub">正眼看画质保真度</text>
+        <text x="0" y="106" class="ft-big-num">99.6%</text>
+        <line x1="0" y1="120" x2="182" y2="120" stroke="var(--hairline)" stroke-width="0.75"/>
+        <text x="0" y="140" class="viz-sub">50 万 3D 粒子一帧耗时</text>
+        <text x="0" y="166" class="ft-big-num" fill="#1F4E79">0.79 秒</text>
+      </g>
+    </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第四章 -->
+  <section class="act tinted" id="act-ai">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>CHAPTER 04</b> 读到这儿估计大家都好奇：同样一天 24 小时，阿泽到底开了什么挂？</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">CHAPTER 04 · AI 外挂体检报告</div>
+          <h2 class="act-h2">秘密揭晓：不是单兵作战，<br/>是 Top 1% 的 AI 战队指挥官</h2>
+        </div>
+        <p class="act-dek">
+          翻遍 <strong>427 次 Antigravity + 125 次 Codex + 284 次 OpenClaw 自动跑腿 + 2,750 条语音灵感</strong>，结果超清晰：综合评分 <strong>91.0 分（稳居全球前 1%）</strong>！唯一亮起小黄灯的是<strong>「亲手微调大模型（74 分）」</strong>——不过年底那 5 台 GB10 小超算已经就位，2027 马上补齐！
+        </p>
+      </div>
+
+      <div class="g-2 reveal">
+        <div>
+          <div class="viz-head">
+            <h3 class="viz-title">看！AI 战队平时怎么打配合</h3>
+            <span class="viz-meta">生态共振弦图 · 悬停外圈高亮连线</span>
+          </div>
+          <svg viewBox="0 0 620 560" class="viz-svg" id="chordSvg" aria-label="AI 战队配合弦图">
+      <path d="M 310.0,101.0 A 179,179 0 0,1 336.4,103.0 Q 310,280 470.6,201.0 A 179,179 0 0,1 480.5,225.6 Q 310,280 310.0,101.0 Z" fill="#1F4E79" class="ch-ribbon" data-a="0" data-b="1"><title>Antigravity (427) ↔ Codex (125)</title></path><path d="M 336.4,103.0 A 179,179 0 0,1 351.3,105.8 Q 310,280 460.5,376.8 A 179,179 0 0,1 451.8,389.2 Q 310,280 336.4,103.0 Z" fill="#1F4E79" class="ch-ribbon" data-a="0" data-b="2"><title>Antigravity (427) ↔ OpenClaw (284)</title></path><path d="M 351.3,105.8 A 179,179 0 0,1 390.4,120.1 Q 310,280 399.1,435.3 A 179,179 0 0,1 360.8,451.6 Q 310,280 351.3,105.8 Z" fill="#1F4E79" class="ch-ribbon" data-a="0" data-b="3"><title>Antigravity (427) ↔ 语音灵感 (2,750)</title></path><path d="M 390.4,120.1 A 179,179 0 0,1 403.6,127.4 Q 310,280 254.1,450.0 A 179,179 0 0,1 239.9,444.7 Q 310,280 390.4,120.1 Z" fill="#1F4E79" class="ch-ribbon" data-a="0" data-b="4"><title>Antigravity (427) ↔ 5×GB10 超算</title></path><path d="M 403.6,127.4 A 179,179 0 0,1 430.8,147.9 Q 310,280 174.4,396.9 A 179,179 0 0,1 154.7,369.1 Q 310,280 403.6,127.4 Z" fill="#1F4E79" class="ch-ribbon" data-a="0" data-b="5"><title>Antigravity (427) ↔ LED 沉浸大屏</title></path><path d="M 430.8,147.9 A 179,179 0 0,1 460.1,182.5 Q 310,280 138.8,227.7 A 179,179 0 0,1 157.4,186.4 Q 310,280 430.8,147.9 Z" fill="#1F4E79" class="ch-ribbon" data-a="0" data-b="6"><title>Antigravity (427) ↔ 清华 & 瑞士硕</title></path><path d="M 460.1,182.5 A 179,179 0 0,1 466.0,192.3 Q 310,280 241.3,114.7 A 179,179 0 0,1 252.0,110.7 Q 310,280 460.1,182.5 Z" fill="#1F4E79" class="ch-ribbon" data-a="0" data-b="7"><title>Antigravity (427) ↔ 音乐 & 疗愈</title></path><path d="M 480.5,225.6 A 179,179 0 0,1 483.6,236.5 Q 310,280 451.8,389.2 A 179,179 0 0,1 444.6,398.0 Q 310,280 480.5,225.6 Z" fill="#3D6E96" class="ch-ribbon" data-a="1" data-b="2"><title>Codex (125) ↔ OpenClaw (284)</title></path><path d="M 483.6,236.5 A 179,179 0 0,1 487.7,258.8 Q 310,280 360.8,451.6 A 179,179 0 0,1 338.7,456.7 Q 310,280 483.6,236.5 Z" fill="#3D6E96" class="ch-ribbon" data-a="1" data-b="3"><title>Codex (125) ↔ 语音灵感 (2,750)</title></path><path d="M 487.7,258.8 A 179,179 0 0,1 488.8,289.1 Q 310,280 239.9,444.7 A 179,179 0 0,1 213.2,430.5 Q 310,280 487.7,258.8 Z" fill="#3D6E96" class="ch-ribbon" data-a="1" data-b="4"><title>Codex (125) ↔ 5×GB10 超算</title></path><path d="M 488.8,289.1 A 179,179 0 0,1 479.6,337.3 Q 310,280 154.7,369.1 A 179,179 0 0,1 136.4,323.5 Q 310,280 488.8,289.1 Z" fill="#3D6E96" class="ch-ribbon" data-a="1" data-b="5"><title>Codex (125) ↔ LED 沉浸大屏</title></path><path d="M 479.6,337.3 A 179,179 0 0,1 469.2,361.7 Q 310,280 157.4,186.4 A 179,179 0 0,1 172.9,164.9 Q 310,280 479.6,337.3 Z" fill="#3D6E96" class="ch-ribbon" data-a="1" data-b="6"><title>Codex (125) ↔ 清华 & 瑞士硕</title></path><path d="M 469.2,361.7 A 179,179 0 0,1 465.6,368.4 Q 310,280 252.0,110.7 A 179,179 0 0,1 259.2,108.4 Q 310,280 469.2,361.7 Z" fill="#3D6E96" class="ch-ribbon" data-a="1" data-b="7"><title>Codex (125) ↔ 音乐 & 疗愈</title></path><path d="M 444.6,398.0 A 179,179 0 0,1 434.1,409.0 Q 310,280 338.7,456.7 A 179,179 0 0,1 323.6,458.5 Q 310,280 444.6,398.0 Z" fill="#C84B31" class="ch-ribbon" data-a="2" data-b="3"><title>OpenClaw (284) ↔ 语音灵感 (2,750)</title></path><path d="M 434.1,409.0 A 179,179 0 0,1 428.6,414.1 Q 310,280 213.2,430.5 A 179,179 0 0,1 206.9,426.3 Q 310,280 434.1,409.0 Z" fill="#9E422E" class="ch-ribbon" data-a="2" data-b="4"><title>OpenClaw (284) ↔ 5×GB10 超算</title></path><path d="M 428.6,414.1 A 179,179 0 0,1 419.8,421.4 Q 310,280 136.4,323.5 A 179,179 0 0,1 134.0,312.4 Q 310,280 428.6,414.1 Z" fill="#386150" class="ch-ribbon" data-a="2" data-b="5"><title>OpenClaw (284) ↔ LED 沉浸大屏</title></path><path d="M 419.8,421.4 A 179,179 0 0,1 413.7,425.9 Q 310,280 172.9,164.9 A 179,179 0 0,1 177.9,159.2 Q 310,280 419.8,421.4 Z" fill="#5F8373" class="ch-ribbon" data-a="2" data-b="6"><title>OpenClaw (284) ↔ 清华 & 瑞士硕</title></path><path d="M 413.7,425.9 A 179,179 0 0,1 407.5,430.1 Q 310,280 259.2,108.4 A 179,179 0 0,1 266.5,106.4 Q 310,280 413.7,425.9 Z" fill="#5B88AE" class="ch-ribbon" data-a="2" data-b="7"><title>OpenClaw (284) ↔ 音乐 & 疗愈</title></path><path d="M 323.6,458.5 A 179,179 0 0,1 316.1,458.9 Q 310,280 206.9,426.3 A 179,179 0 0,1 200.8,421.8 Q 310,280 323.6,458.5 Z" fill="#C84B31" class="ch-ribbon" data-a="3" data-b="4"><title>语音灵感 (2,750) ↔ 5×GB10 超算</title></path><path d="M 316.1,458.9 A 179,179 0 0,1 297.1,458.5 Q 310,280 134.0,312.4 A 179,179 0 0,1 131.5,293.6 Q 310,280 316.1,458.9 Z" fill="#386150" class="ch-ribbon" data-a="3" data-b="5"><title>语音灵感 (2,750) ↔ LED 沉浸大屏</title></path><path d="M 297.1,458.5 A 179,179 0 0,1 274.6,455.5 Q 310,280 177.9,159.2 A 179,179 0 0,1 194.3,143.4 Q 310,280 297.1,458.5 Z" fill="#5F8373" class="ch-ribbon" data-a="3" data-b="6"><title>语音灵感 (2,750) ↔ 清华 & 瑞士硕</title></path><path d="M 274.6,455.5 A 179,179 0 0,1 263.5,452.9 Q 310,280 266.5,106.4 A 179,179 0 0,1 277.6,104.0 Q 310,280 274.6,455.5 Z" fill="#C84B31" class="ch-ribbon" data-a="3" data-b="7"><title>语音灵感 (2,750) ↔ 音乐 & 疗愈</title></path><path d="M 200.8,421.8 A 179,179 0 0,1 192.0,414.6 Q 310,280 131.5,293.6 A 179,179 0 0,1 131.0,282.3 Q 310,280 200.8,421.8 Z" fill="#386150" class="ch-ribbon" data-a="4" data-b="5"><title>5×GB10 超算 ↔ LED 沉浸大屏</title></path><path d="M 192.0,414.6 A 179,179 0 0,1 181.0,404.1 Q 310,280 194.3,143.4 A 179,179 0 0,1 206.3,134.1 Q 310,280 192.0,414.6 Z" fill="#5F8373" class="ch-ribbon" data-a="4" data-b="6"><title>5×GB10 超算 ↔ 清华 & 瑞士硕</title></path><path d="M 131.0,282.3 A 179,179 0 0,1 132.6,255.8 Q 310,280 206.3,134.1 A 179,179 0 0,1 228.9,120.4 Q 310,280 131.0,282.3 Z" fill="#386150" class="ch-ribbon" data-a="5" data-b="6"><title>LED 沉浸大屏 ↔ 清华 & 瑞士硕</title></path><path d="M 132.6,255.8 A 179,179 0 0,1 136.2,237.2 Q 310,280 277.6,104.0 A 179,179 0 0,1 296.4,101.5 Q 310,280 132.6,255.8 Z" fill="#386150" class="ch-ribbon" data-a="5" data-b="7"><title>LED 沉浸大屏 ↔ 音乐 & 疗愈</title></path><path d="M 228.9,120.4 A 179,179 0 0,1 232.3,118.7 Q 310,280 296.4,101.5 A 179,179 0 0,1 300.2,101.3 Q 310,280 228.9,120.4 Z" fill="#5F8373" class="ch-ribbon" data-a="6" data-b="7"><title>清华 & 瑞士硕 ↔ 音乐 & 疗愈</title></path>
+      <path d="M 310.0,82.0 A 198,198 0 0,1 482.6,183.0 L 468.6,190.8 A 182,182 0 0,0 310.0,98.0 Z" fill="#1F4E79" class="ch-arc" data-g="0"/><text x="417.0" y="93.0" text-anchor="start" class="viz-lbl">Antigravity (427)</text><path d="M 487.7,192.6 A 198,198 0 0,1 482.2,377.8 L 468.2,369.9 A 182,182 0 0,0 473.3,199.7 Z" fill="#3D6E96" class="ch-arc" data-g="1"/><text x="521.9" y="290.3" text-anchor="start" class="viz-lbl">Codex (125)</text><path d="M 476.5,387.1 A 198,198 0 0,1 417.8,446.1 L 409.1,432.7 A 182,182 0 0,0 463.1,378.5 Z" fill="#5B88AE" class="ch-arc" data-g="2"/><text x="460.2" y="433.6" text-anchor="start" class="viz-lbl">OpenClaw (284)</text><path d="M 408.5,451.8 A 198,198 0 0,1 258.6,471.2 L 262.8,455.8 A 182,182 0 0,0 400.6,437.9 Z" fill="#C84B31" class="ch-arc" data-g="3"/><text x="337.3" y="500.2" text-anchor="middle" class="viz-lbl">语音灵感 (2,750)</text><path d="M 248.2,468.1 A 198,198 0 0,1 167.3,417.3 L 178.9,406.2 A 182,182 0 0,0 253.2,452.9 Z" fill="#9E422E" class="ch-arc" data-g="4"/><text x="197.2" y="469.5" text-anchor="end" class="viz-lbl">5×GB10 超算</text><path d="M 160.0,409.3 A 198,198 0 0,1 117.7,232.7 L 133.3,236.5 A 182,182 0 0,0 172.1,398.8 Z" fill="#386150" class="ch-arc" data-g="5"/><text x="103.8" y="333.4" text-anchor="end" class="viz-lbl">LED 沉浸大屏</text><path d="M 120.6,222.2 A 198,198 0 0,1 224.1,101.6 L 231.0,116.0 A 182,182 0 0,0 135.9,226.8 Z" fill="#5F8373" class="ch-arc" data-g="6"/><text x="149.1" y="145.9" text-anchor="end" class="viz-lbl">清华 & 瑞士硕</text><path d="M 234.0,97.2 A 198,198 0 0,1 299.1,82.3 L 300.0,98.3 A 182,182 0 0,0 240.2,111.9 Z" fill="#8C7456" class="ch-arc" data-g="7"/><text x="262.8" y="69.3" text-anchor="end" class="viz-lbl">音乐 & 疗愈</text>
+    </svg>
+        </div>
+        <div>
+          <div class="viz-head">
+            <h3 class="viz-title">AI 六维战力雷达（那片红的就是明年升级点！）</h3>
+            <span class="viz-meta">南丁格尔玫瑰图 · 综合 91.0 分</span>
+          </div>
+          <svg viewBox="0 0 500 440" class="viz-svg" aria-label="AI 六维战力南丁格尔玫瑰图">
+      <circle cx="250" cy="224" r="72.0" class="rose-ring"/><circle cx="250" cy="224" r="102.0" class="rose-ring"/><circle cx="250" cy="224" r="132.0" class="rose-ring"/><circle cx="250" cy="224" r="162.0" class="rose-ring"/>
+      <path d="M 255.5,66.9 A 157.2,157.2 0 0,1 383.3,140.7 L 285.6,201.7 A 42,42 0 0,0 251.5,182.0 Z" fill="#1F4E79" fill-opacity="0.88" class="rose-petal"/><text x="342.0" y="62.7" text-anchor="start" class="viz-lbl">带 AI 战队</text><text x="342.0" y="77.7" text-anchor="start" class="viz-num" fill="var(--cobalt)">96 分</text><path d="M 387.7,150.8 A 156.0,156.0 0 0,1 387.7,297.2 L 287.1,243.7 A 42,42 0 0,0 287.1,204.3 Z" fill="#2C5E8A" fill-opacity="0.88" class="rose-petal"/><text x="434.0" y="222.0" text-anchor="start" class="viz-lbl">玩转空间 AI</text><text x="434.0" y="237.0" text-anchor="start" class="viz-num" fill="var(--cobalt)">95 分</text><path d="M 381.3,306.0 A 154.8,154.8 0 0,1 255.4,378.7 L 251.5,266.0 A 42,42 0 0,0 285.6,246.3 Z" fill="#3D709B" fill-opacity="0.88" class="rose-petal"/><text x="342.0" y="381.3" text-anchor="start" class="viz-lbl">产品变现力</text><text x="342.0" y="396.3" text-anchor="start" class="viz-num" fill="var(--cobalt)">94 分</text><path d="M 244.9,370.3 A 146.4,146.4 0 0,1 125.9,301.6 L 214.4,246.3 A 42,42 0 0,0 248.5,266.0 Z" fill="#5685AC" fill-opacity="0.88" class="rose-petal"/><text x="158.0" y="381.3" text-anchor="end" class="viz-lbl">攒算力集群</text><text x="158.0" y="396.3" text-anchor="end" class="viz-num" fill="var(--cobalt)">87 分</text><path d="M 121.8,292.2 A 145.2,145.2 0 0,1 121.8,155.8 L 212.9,204.3 A 42,42 0 0,0 212.9,243.7 Z" fill="#6F9ABC" fill-opacity="0.88" class="rose-petal"/><text x="66.0" y="222.0" text-anchor="end" class="viz-lbl">深度学习功底</text><text x="66.0" y="237.0" text-anchor="end" class="viz-num" fill="var(--cobalt)">86 分</text><path d="M 139.1,154.7 A 130.8,130.8 0 0,1 245.4,93.3 L 248.5,182.0 A 42,42 0 0,0 214.4,201.7 Z" fill="#C84B31" fill-opacity="0.88" class="rose-petal"/><text x="158.0" y="62.7" text-anchor="end" class="viz-lbl">亲手训模型</text><text x="158.0" y="77.7" text-anchor="end" class="viz-num" fill="var(--accent)">74 分</text>
+      <circle cx="250" cy="224" r="40" fill="var(--bg)"/>
+      <text x="250" y="222" text-anchor="middle" class="rose-center-num">91.0</text>
+      <text x="250" y="238" text-anchor="middle" class="rose-center-sub">TOP 1%</text>
+    </svg>
+        </div>
+      </div>
+
+      <div class="tier-row reveal">
+        <div class="tier-c">
+          <div class="viz-meta">青铜 / 99% 玩家</div>
+          <h4>对话框聊天党</h4>
+          <p>把 AI 当高级搜索引擎或改文案工具，聊完关掉窗口，干活速度还是单线程。</p>
+        </div>
+        <div class="tier-c you">
+          <div class="viz-meta" style="color:var(--accent);">👑 2026 实测段位 · TOP 1%</div>
+          <h4>AI 战队总导演 · 91.0 分</h4>
+          <p>让多个 AI 代理像真人团队一样分工协作：写代码、做 3D 展厅、发每日早报、搭 605G 算力，一个人干出一整个工作室的爽感！</p>
+        </div>
+        <div class="tier-c">
+          <div class="viz-meta">传说 / 0.0001% 大神</div>
+          <h4>造基础模型的大佬</h4>
+          <p>在前沿实验室改写下一代模型基因——2027 用 <strong>5×GB10</strong> 亲手练一两款专属模型，离这个圈子又近一大步！</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第五章 -->
+  <section class="act" id="act-body">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>CHAPTER 05</b> 关掉电脑换上跑鞋！这一章是全年最热血、也最让人哭笑不得的反差萌……</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">CHAPTER 05 · 运动高光 × 睡眠红牌</div>
+          <h2 class="act-h2">法拉利同款心肺引擎，<br/>却配了个 01:49 才睡的熬夜冠军</h2>
+        </div>
+        <p class="act-dek">
+          Garmin 手表直接发了张“超跑体检单”：最大摄氧量 <strong>54（同龄男性前 5%）</strong>、身体年龄只有 <strong>25.5 岁</strong>！从香港破四、清华晨跑队马拉松、深圳凌晨 5:56 晨跑、新加坡擎天树单车与橘色落日晚跑，到崇礼越山向海开香槟、六盘水家乡全马和 50 米露天泳池刷 4 PR……可一到晚上 23:00 脑洞大开，平均睡眠只剩 <strong>5 小时 11 分</strong>——明年一定睡饱！
+        </p>
+      </div>
+
+      <div class="g-4 reveal" style="margin-bottom:34px;">
+        <div class="m-cell">
+          <div class="m-k">超跑心肺 · VO₂ MAX</div>
+          <div class="m-v pine">54</div>
+          <div class="m-s">前 5% 卓越级 · 静息心率才 48</div>
+        </div>
+        <div class="m-cell">
+          <div class="m-k">逆生长 · 身体年龄</div>
+          <div class="m-v blue">25.5 岁</div>
+          <div class="m-s">比实际年轻 4.5 岁 · 状态超棒</div>
+        </div>
+        <div class="m-cell">
+          <div class="m-k">年度名场面 · 破四+4PR</div>
+          <div class="m-v">3:58:49</div>
+          <div class="m-s">香港破四全马 · 单次畅游 4,200m</div>
+        </div>
+        <div class="m-cell">
+          <div class="m-k">⚠️ 唯一红牌 · 熬夜警告</div>
+          <div class="m-v red">5h 11m</div>
+          <div class="m-s">平均 01:49 才睡 · Q4 跑量断崖</div>
+        </div>
+      </div>
+
+      <div class="story-gallery-head reveal" style="margin-top:0; border-top:none; padding-top:4px;">
+        <div class="sg-title">🏅 2026 暴汗快乐相册：全马 × 清华晨跑队 × 越山向海 × 跨城泳骑跑 <span class="sg-pill">12 张热血实拍</span></div>
+        <div class="sg-hint">每张脸上的笑容都藏不住 · 点击看原比例高清大图</div>
+      </div>
+      <div class="photo-grid-4 reveal" style="margin-bottom:40px;">
+        <figure class="photo-card" data-lb="1" tabindex="0" role="button" aria-label="查看大图：香港 · 渣打全马破四">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_hk_finish.jpg" alt="香港 · 渣打全马破四 - 3:58:49！穿着荧光绿背心张开双臂冲过香江赛道，开心到飞起" style="object-position:50% 26%;"/>
+        <span class="pc-loc red">📍 香港 · 渣打全马破四</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.01.18</span>
+        <span class="pc-text">3:58:49！穿着荧光绿背心张开双臂冲过香江赛道，开心到飞起</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="6" tabindex="0" role="button" aria-label="查看大图：北京 · 香山越野赛">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_xs_tape.jpg" alt="北京 · 香山越野赛 - 张开双臂冲破红线！春天的山野风把所有疲惫都吹散了" style="object-position:50% 26%;"/>
+        <span class="pc-loc pine">📍 北京 · 香山越野赛</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.03.29</span>
+        <span class="pc-text">张开双臂冲破红线！春天的山野风把所有疲惫都吹散了</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="7" tabindex="0" role="button" aria-label="查看大图：北京 · 清华晨跑队">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_xs_cake.jpg" alt="北京 · 清华晨跑队 - 跑完越野还有定制的山野路线大蛋糕，这群跑友太会玩了" style="object-position:50% 38%;"/>
+        <span class="pc-loc">📍 北京 · 清华晨跑队</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.03.29</span>
+        <span class="pc-text">跑完越野还有定制的山野路线大蛋糕，这群跑友太会玩了</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="27" tabindex="0" role="button" aria-label="查看大图：贵州 · 六盘水家乡全马">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_lps_mara.jpg" alt="贵州 · 六盘水家乡全马 - 回到凉都老家跑一场夏天全马，和跑友牵手冲刺笑开花" style="object-position:50% 22%;"/>
+        <span class="pc-loc pine">📍 贵州 · 六盘水家乡全马</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.07.19</span>
+        <span class="pc-text">回到凉都老家跑一场夏天全马，和跑友牵手冲刺笑开花</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="9" tabindex="0" role="button" aria-label="查看大图：北京 · 清华晨跑队马拉松">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_thu_mara_grp.jpg" alt="北京 · 清华晨跑队马拉松 - 2026 晨跑队第一届马拉松大合照！满屏笑容与奖牌，青春感直接溢出" style="object-position:50% 52%;"/>
+        <span class="pc-loc blue">📍 北京 · 清华晨跑队马拉松</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.04.26</span>
+        <span class="pc-text">2026 晨跑队第一届马拉松大合照！满屏笑容与奖牌，青春感直接溢出</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="10" tabindex="0" role="button" aria-label="查看大图：北京 · 晨跑队志愿补给">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_thu_water.jpg" alt="北京 · 晨跑队志愿补给 - 化身赛道最热情递水官！把补给杯和加油声一起递给奔跑的伙伴" style="object-position:50% 38%;"/>
+        <span class="pc-loc pine">📍 北京 · 晨跑队志愿补给</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.04.26</span>
+        <span class="pc-text">化身赛道最热情递水官！把补给杯和加油声一起递给奔跑的伙伴</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="22" tabindex="0" role="button" aria-label="查看大图：崇礼 · 越山向海接力">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_htc_run.jpg" alt="崇礼 · 越山向海接力 - 奔跑在 6 月青山林荫道上，风里都是夏天的味道" style="object-position:50% 36%;"/>
+        <span class="pc-loc pine">📍 崇礼 · 越山向海接力</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.06.14</span>
+        <span class="pc-text">奔跑在 6 月青山林荫道上，风里都是夏天的味道</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="23" tabindex="0" role="button" aria-label="查看大图：崇礼 · 越山向海完赛">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_htc_champ.jpg" alt="崇礼 · 越山向海完赛 - 挂上奖牌举起香槟！越山向海人车接力和队友一起疯一起赢" style="object-position:50% 25%;"/>
+        <span class="pc-loc red">📍 崇礼 · 越山向海完赛</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.06.14</span>
+        <span class="pc-text">挂上奖牌举起香槟！越山向海人车接力和队友一起疯一起赢</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="26" tabindex="0" role="button" aria-label="查看大图：户外 · 50米青山露天泳池">
+      <div class="pc-frame ar-45">
+        <img src="assets/photos/p_pool_50m.jpg" alt="户外 · 50米青山露天泳池 - 背靠整片翠绿山林畅游 50 米大池！今年一口气刷破 4 项游泳 PR" style="object-position:50% 55%;"/>
+        <span class="pc-loc blue">📍 户外 · 50米青山露天泳池</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.06.19</span>
+        <span class="pc-text">背靠整片翠绿山林畅游 50 米大池！今年一口气刷破 4 项游泳 PR</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="16" tabindex="0" role="button" aria-label="查看大图：深圳 · 05:56 晨跑 8km">
+      <div class="pc-frame ar-45">
+        <img src="assets/photos/p_sz_run.jpg" alt="深圳 · 05:56 晨跑 8km - 凌晨 5:56 起跑打卡红桥与满眼绿意，清晨的深圳只属于早起跑者" style="object-position:50% 52%;"/>
+        <span class="pc-loc pine">📍 深圳 · 05:56 晨跑 8km</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.16</span>
+        <span class="pc-text">凌晨 5:56 起跑打卡红桥与满眼绿意，清晨的深圳只属于早起跑者</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="19" tabindex="0" role="button" aria-label="查看大图：新加坡 · 滨海湾单车骑行">
+      <div class="pc-frame ar-45">
+        <img src="assets/photos/p_sg_cycle.jpg" alt="新加坡 · 滨海湾单车骑行 - 在擎天树下迎着晚风骑行 3.75 km，把出差过成一场城市微旅行" style="object-position:50% 56%;"/>
+        <span class="pc-loc blue">📍 新加坡 · 滨海湾单车骑行</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.18</span>
+        <span class="pc-text">在擎天树下迎着晚风骑行 3.75 km，把出差过成一场城市微旅行</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="20" tabindex="0" role="button" aria-label="查看大图：新加坡 · 橘色落日晚跑">
+      <div class="pc-frame ar-45">
+        <img src="assets/photos/p_strava_run.jpg" alt="新加坡 · 橘色落日晚跑 - 5.85 km 落日慢跑！在热带晚霞和复古路灯下跑出电影氛围感" style="object-position:50% 62%;"/>
+        <span class="pc-loc red">📍 新加坡 · 橘色落日晚跑</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.18</span>
+        <span class="pc-text">5.85 km 落日慢跑！在热带晚霞和复古路灯下跑出电影氛围感</span>
+      </figcaption>
+    </figure>
+      </div>
+
+      <div class="g-21 reveal" style="margin-bottom:32px; border-top:0.5px solid var(--hairline-strong); padding-top:32px;">
+        <div>
+          <div class="print-frame">
+            <img src="assets/plates/grainy_01_body.jpg" alt="晨跑破四与深夜台灯的复古颗粒插画"/>
+          </div>
+          <div class="plate-foot">
+            <span>EDITORIAL PRINT 01 · 一半是清晨跑道，一半是深夜台灯</span>
+            <span>清晨冲线的自由 ↔ 凌晨一点多的灵感上头</span>
+          </div>
+        </div>
+        <div>
+          <div class="viz-head" style="margin-bottom:4px;">
+            <h3 class="viz-title">猫头鹰作息实录：大脑几点最嗨？</h3>
+            <span class="viz-meta">2,750 条语音时间 × Garmin 睡眠</span>
+          </div>
+          <svg viewBox="0 0 480 440" class="viz-svg" aria-label="24小时猫头鹰作息玫瑰图">
+      <circle cx="240" cy="224" r="84.3" class="rose-ring"/><circle cx="240" cy="224" r="122.6" class="rose-ring"/><circle cx="240" cy="224" r="162.0" class="rose-ring"/>
+      <path d="M 241.8,104.2 A 119.9,119.9 0 0,1 269.3,107.8 L 251.2,179.4 A 46,46 0 0,0 240.7,178.0 Z" fill="#C84B31" fill-opacity="0.88"><title>00:00 — 抓到 163 条语音灵感</title></path><text x="263.5" y="49.5" text-anchor="middle" class="viz-month">00h</text><path d="M 260.4,152.3 A 74.5,74.5 0 0,1 276.3,158.9 L 262.4,183.8 A 46,46 0 0,0 252.6,179.8 Z" fill="#BFB8AA" fill-opacity="0.88"><title>01:00 — 抓到 63 条语音灵感</title></path><path d="M 273.4,168.2 A 65.0,65.0 0 0,1 285.3,177.3 L 272.0,191.0 A 46,46 0 0,0 263.6,184.5 Z" fill="#BFB8AA" fill-opacity="0.88"><title>02:00 — 抓到 42 条语音灵感</title></path><path d="M 284.4,180.9 A 61.9,61.9 0 0,1 293.1,192.3 L 279.5,200.4 A 46,46 0 0,0 273.0,192.0 Z" fill="#BFB8AA" fill-opacity="0.88"><title>03:00 — 抓到 35 条语音灵感</title></path><text x="382.8" y="118.4" text-anchor="middle" class="viz-month">03h</text><path d="M 291.3,195.4 A 58.7,58.7 0 0,1 296.5,208.0 L 284.2,211.4 A 46,46 0 0,0 280.2,201.6 Z" fill="#BFB8AA" fill-opacity="0.88"><title>04:00 — 抓到 28 条语音灵感</title></path><path d="M 300.0,208.9 A 61.9,61.9 0 0,1 301.9,223.1 L 286.0,223.3 A 46,46 0 0,0 284.6,212.8 Z" fill="#BFB8AA" fill-opacity="0.88"><title>05:00 — 抓到 35 条语音灵感</title></path><path d="M 294.6,224.8 A 54.6,54.6 0 0,1 293.0,237.3 L 284.6,235.2 A 46,46 0 0,0 286.0,224.7 Z" fill="#BFB8AA" fill-opacity="0.88"><title>06:00 — 抓到 19 条语音灵感</title></path><text x="418.5" y="251.5" text-anchor="middle" class="viz-month">06h</text><path d="M 293.4,239.2 A 55.5,55.5 0 0,1 288.5,251.0 L 280.2,246.4 A 46,46 0 0,0 284.2,236.6 Z" fill="#BFB8AA" fill-opacity="0.88"><title>07:00 — 抓到 21 条语音灵感</title></path><path d="M 305.9,263.4 A 76.8,76.8 0 0,1 295.1,277.5 L 273.0,256.0 A 46,46 0 0,0 279.5,247.6 Z" fill="#BFB8AA" fill-opacity="0.88"><title>08:00 — 抓到 68 条语音灵感</title></path><path d="M 303.9,289.9 A 91.8,91.8 0 0,1 287.1,302.8 L 263.6,263.5 A 46,46 0 0,0 272.0,257.0 Z" fill="#BFB8AA" fill-opacity="0.88"><title>09:00 — 抓到 101 条语音灵感</title></path><text x="349.6" y="370.8" text-anchor="middle" class="viz-month">09h</text><path d="M 300.8,333.0 A 124.8,124.8 0 0,1 274.1,344.1 L 252.6,268.2 A 46,46 0 0,0 262.4,264.2 Z" fill="#1F4E79" fill-opacity="0.88"><title>10:00 — 抓到 174 条语音灵感</title></path><path d="M 269.3,340.2 A 119.9,119.9 0 0,1 241.8,343.8 L 240.7,270.0 A 46,46 0 0,0 251.2,268.6 Z" fill="#1F4E79" fill-opacity="0.88"><title>11:00 — 抓到 163 条语音灵感</title></path><path d="M 238.8,301.7 A 77.7,77.7 0 0,1 221.0,299.4 L 228.8,268.6 A 46,46 0 0,0 239.3,270.0 Z" fill="#BFB8AA" fill-opacity="0.88"><title>12:00 — 抓到 70 条语音灵感</title></path><text x="216.5" y="406.5" text-anchor="middle" class="viz-month">12h</text><path d="M 216.9,305.3 A 84.5,84.5 0 0,1 198.8,297.8 L 217.6,264.2 A 46,46 0 0,0 227.4,268.2 Z" fill="#BFB8AA" fill-opacity="0.88"><title>13:00 — 抓到 85 条语音灵感</title></path><path d="M 174.6,333.5 A 127.6,127.6 0 0,1 151.2,315.5 L 208.0,257.0 A 46,46 0 0,0 216.4,263.5 Z" fill="#1F4E79" fill-opacity="0.88"><title>14:00 — 抓到 180 条语音灵感</title></path><path d="M 158.9,302.7 A 113.1,113.1 0 0,1 142.9,282.0 L 200.5,247.6 A 46,46 0 0,0 207.0,256.0 Z" fill="#1F4E79" fill-opacity="0.88"><title>15:00 — 抓到 148 条语音灵感</title></path><text x="97.2" y="337.6" text-anchor="middle" class="viz-month">15h</text><path d="M 131.0,284.8 A 124.8,124.8 0 0,1 119.9,258.1 L 195.8,236.6 A 46,46 0 0,0 199.8,246.4 Z" fill="#1F4E79" fill-opacity="0.88"><title>16:00 — 抓到 174 条语音灵感</title></path><path d="M 127.3,252.4 A 116.2,116.2 0 0,1 123.8,225.7 L 194.0,224.7 A 46,46 0 0,0 195.4,235.2 Z" fill="#1F4E79" fill-opacity="0.88"><title>17:00 — 抓到 155 条语音灵感</title></path><path d="M 127.4,222.3 A 112.6,112.6 0 0,1 130.8,196.5 L 195.4,212.8 A 46,46 0 0,0 194.0,223.3 Z" fill="#BFB8AA" fill-opacity="0.88"><title>18:00 — 抓到 147 条语音灵感</title></path><text x="61.5" y="204.5" text-anchor="middle" class="viz-month">18h</text><path d="M 153.0,199.3 A 90.4,90.4 0 0,1 161.0,180.0 L 199.8,201.6 A 46,46 0 0,0 195.8,211.4 Z" fill="#BFB8AA" fill-opacity="0.88"><title>19:00 — 抓到 98 条语音灵感</title></path><path d="M 142.9,166.0 A 113.1,113.1 0 0,1 158.9,145.3 L 207.0,192.0 A 46,46 0 0,0 200.5,200.4 Z" fill="#BFB8AA" fill-opacity="0.88"><title>20:00 — 抓到 148 条语音灵感</title></path><path d="M 148.3,129.5 A 131.6,131.6 0 0,1 172.5,111.0 L 216.4,184.5 A 46,46 0 0,0 208.0,191.0 Z" fill="#1F4E79" fill-opacity="0.88"><title>21:00 — 抓到 189 条语音灵感</title></path><text x="130.4" y="85.2" text-anchor="middle" class="viz-month">21h</text><path d="M 176.1,109.4 A 131.2,131.2 0 0,1 204.1,97.8 L 227.4,179.8 A 46,46 0 0,0 217.6,183.8 Z" fill="#C84B31" fill-opacity="0.88"><title>22:00 — 抓到 188 条语音灵感</title></path><path d="M 200.4,66.9 A 162.0,162.0 0 0,1 237.6,62.0 L 239.3,178.0 A 46,46 0 0,0 228.8,179.4 Z" fill="#C84B31" fill-opacity="0.88"><title>23:00 — 抓到 256 条语音灵感</title></path>
+      <line x1="240" y1="224" x2="318.0" y2="72.9" stroke="#C84B31" stroke-width="1.4" stroke-dasharray="3,3"/>
+      <text x="326.0" y="68.9" text-anchor="start" class="viz-callout-red">平均 01:49 才睡</text>
+      <text x="205.2" y="37.6" text-anchor="end" class="viz-callout-red">23:00 灵感最嗨 (256次)</text>
+      <circle cx="240" cy="224" r="44" fill="var(--bg)"/>
+      <text x="240" y="222" text-anchor="middle" class="rose-center-num">5h 11m</text>
+      <text x="240" y="238" text-anchor="middle" class="rose-center-sub" fill="#C84B31">日均睡眠</text>
+    </svg>
+        </div>
+      </div>
+
+      <div class="reveal table-wrap">
+        <table class="swiss-table">
+          <thead><tr><th>运动项目</th><th>今年玩得最开心的瞬间</th><th class="num">次数</th><th class="num">总里程</th><th class="num">总耗时</th></tr></thead>
+          <tbody>
+            <tr><td>🏃 跑步 &amp; 越野</td><td>香港 3:58:49 破四 · 香山撞线 · 清华晨跑队马拉松 · 崇礼越山向海 · 六盘水家乡全马</td><td class="num">100 场</td><td class="num">540.51 km</td><td class="num">60.3 小时</td></tr>
+            <tr><td>🚴 城市骑行</td><td>单次飙出 31.1 km · 新加坡擎天树晚风骑行 · 亮马河骑行，高德导航 103 km</td><td class="num">43 场</td><td class="num">189.61 km</td><td class="num">13.6 小时</td></tr>
+            <tr><td>🏊 泳池 &amp; 公开水域</td><td>露天 50 米大池单次狂游 4,200 米！顺手刷爆 100/400/750/1000m 四项个人纪录</td><td class="num">38 场</td><td class="num">40.21 km</td><td class="num">20.5 小时</td></tr>
+            <tr><td>⛰️ 山野徒步</td><td>3/29 拉练 28.4 km · 全年走了 288.4 万步 · 累计爬升 7,243 米（快一座珠峰！）</td><td class="num">15 场</td><td class="num">95.73 km</td><td class="num">26.2 小时</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第六章 -->
+  <section class="act tinted" id="act-global">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>CHAPTER 06</b> 既然双脚停不下来，那就直接飞出国门——看看这一年登机牌都去了哪！</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">CHAPTER 06 · 全球化足迹与明信片墙</div>
+          <h2 class="act-h2">高德认证「环球旅行家」：<br/>306 天在路上，打卡 44 城与 4 国</h2>
+        </div>
+        <p class="act-dek">
+          高德地图颁了<strong>「环球旅行家」</strong>称号（到访 4 个海外国家，超越北京 98% 的人），航旅纵横喊<strong>「里程王」</strong>（21 飞超越 97.77% 同龄人）！从澳门日出、新加坡植物园与滨海湾擎天树、云南菌子锅与小猕猴，到东京新宿霓虹、浪漫东京塔和新加坡 Google 绿植墙——世界越走越大！
+        </p>
+      </div>
+
+      <div class="g-4 reveal" style="margin-bottom:34px;">
+        <div class="m-cell">
+          <div class="m-k">海外闯荡 · 北京前 2%</div>
+          <div class="m-v red">4 个国家</div>
+          <div class="m-s">新加坡 · 日本 · 韩国 · 马来西亚</div>
+        </div>
+        <div class="m-cell">
+          <div class="m-k">脚步不停 · 全年出行</div>
+          <div class="m-v blue">44 城 · 306 天</div>
+          <div class="m-s">15 省 34 市 · 人生累计 184 城</div>
+        </div>
+        <div class="m-cell">
+          <div class="m-k">最远坐标 · 一路向南</div>
+          <div class="m-v">4,477 km</div>
+          <div class="m-s">海外新加坡 · 国内西双版纳 2,479 km</div>
+        </div>
+        <div class="m-cell">
+          <div class="m-k">热心活地图 · 高德 LV.5</div>
+          <div class="m-v pine">1.9 万人</div>
+          <div class="m-s">真实点评帮过近两万陌生人！</div>
+        </div>
+      </div>
+
+      <div class="g-2 reveal" style="margin-bottom:12px;">
+        <div>
+          <div class="viz-head">
+            <h3 class="viz-title">44 座城时空方块：哪座城市最偏爱你？</h3>
+            <span class="viz-meta">面积越大 = 停留越久或故事越密</span>
+          </div>
+          <svg viewBox="0 0 540 360" class="viz-svg" aria-label="2026 44城与4国足迹块状图"><g class="tm-cell"><rect x="0" y="0" width="260" height="210" rx="3" fill="#1F4E79"/><text x="14" y="24" fill="#F5F2EB" opacity="0.82" font-size="11" font-weight="500">北京大本营</text><text x="14" y="56" fill="#F5F2EB" font-family="var(--serif)" font-size="25" font-weight="600">171 天</text><text x="14" y="196" fill="#F5F2EB" opacity="0.84" font-size="10.5">海淀/鸟巢/香山 · 新解锁 39 km²</text></g><g class="tm-cell"><rect x="264" y="0" width="276" height="134" rx="3" fill="#386891"/><text x="278" y="24" fill="#F5F2EB" opacity="0.82" font-size="11" font-weight="500">深圳 · 第二主场</text><text x="278" y="56" fill="#F5F2EB" font-family="var(--serif)" font-size="25" font-weight="600">64 天</text><text x="278" y="120" fill="#F5F2EB" opacity="0.84" font-size="10.5">起落 15 次 · 12 趟京深专线</text></g><g class="tm-cell"><rect x="264" y="138" width="152" height="114" rx="3" fill="#C84B31"/><text x="278" y="162" fill="#F5F2EB" opacity="0.82" font-size="11" font-weight="500">新加坡 · 最远海外</text><text x="278" y="194" fill="#F5F2EB" font-family="var(--serif)" font-size="25" font-weight="600">4,477 km</text><text x="278" y="238" fill="#F5F2EB" opacity="0.84" font-size="10.5">3 赴狮城 · 打卡 Google</text></g><g class="tm-cell"><rect x="420" y="138" width="120" height="114" rx="3" fill="#D56A53"/><text x="434" y="162" fill="#F5F2EB" opacity="0.82" font-size="11" font-weight="500">东京 / 千叶</text><text x="434" y="194" fill="#F5F2EB" font-family="var(--serif)" font-size="25" font-weight="600">2 次赴日</text><text x="434" y="238" fill="#F5F2EB" opacity="0.84" font-size="10.5">三折幕 · 温泉浴衣</text></g><g class="tm-cell"><rect x="0" y="214" width="144" height="146" rx="3" fill="#5C786C"/><text x="14" y="238" fill="#F5F2EB" opacity="0.82" font-size="11" font-weight="500">滇川渝黔大环线</text><text x="14" y="270" fill="#F5F2EB" font-family="var(--serif)" font-size="25" font-weight="600">12天·15地</text><text x="14" y="346" fill="#F5F2EB" opacity="0.84" font-size="10.5">菌子锅 · 版纳 2,479 km</text></g><g class="tm-cell"><rect x="148" y="214" width="112" height="146" rx="3" fill="#8C7D68"/><text x="162" y="238" fill="#F5F2EB" opacity="0.82" font-size="11" font-weight="500">香港 / 澳门</text><text x="162" y="270" fill="#F5F2EB" font-family="var(--serif)" font-size="25" font-weight="600">74.78%</text><text x="162" y="346" fill="#F5F2EB" opacity="0.84" font-size="10.5">澳门日出 · 香港破四</text></g><g class="tm-cell"><rect x="264" y="256" width="146" height="104" rx="3" fill="#B8AEA0"/><text x="278" y="280" fill="#181816" opacity="0.82" font-size="11" font-weight="500">华东六城</text><text x="278" y="312" fill="#181816" font-family="var(--serif)" font-size="25" font-weight="600">5 月环游</text><text x="278" y="346" fill="#181816" opacity="0.84" font-size="10.5">沪/宁/杭/甬/湖/嘉</text></g><g class="tm-cell"><rect x="414" y="256" width="126" height="104" rx="3" fill="#D9D2C5"/><text x="428" y="280" fill="#181816" opacity="0.82" font-size="11" font-weight="500">釜山·雪邦·崇礼</text><text x="428" y="312" fill="#181816" font-family="var(--serif)" font-size="25" font-weight="600">4 国前2%</text><text x="428" y="346" fill="#181816" opacity="0.84" font-size="10.5">跨国中转 · 越山向海</text></g></svg>
+        </div>
+        <div>
+          <div class="viz-head">
+            <h3 class="viz-title">2026 亚太飞行航线图（75,000+ km）</h3>
+            <span class="viz-meta">绕地球快两圈 · 21 次航旅 + 国际航段</span>
+          </div>
+          <svg viewBox="0 0 560 360" class="viz-svg" aria-label="2026 亚太跨国飞行地图">
+      <defs><clipPath id="ftMapClip"><rect x="22" y="22" width="516" height="316" rx="3"/></clipPath></defs>
+      <rect x="22" y="22" width="516" height="316" rx="3" fill="var(--surface)"/>
+      <g clip-path="url(#ftMapClip)"><polygon points="22.0,22.0 432.6,22.0 391.5,35.6 318.3,53.9 289.4,60.1 282.8,47.8 247.3,59.4 300.5,69.6 269.5,83.2 292.8,112.4 291.7,121.2 279.4,137.5 251.7,157.9 209.5,171.5 171.8,178.3 162.9,186.5 138.5,178.3 113.0,195.3 141.8,215.7 152.9,241.5 127.4,254.4 105.2,263.2 88.6,253.1 56.4,233.3 40.9,256.5 74.2,282.3 92.5,315.2 88.6,314.9 64.2,303.3 53.1,287.7 30.9,270.0 33.1,239.5 22.0,212.3" class="ft-land"/><polygon points="320.5,53.9 329.4,66.2 340.5,86.6 367.1,87.2 373.8,85.2 372.7,69.6 356.0,58.0 382.6,39.0 321.6,51.2" class="ft-land"/><polygon points="388.2,111.0 384.9,96.1 393.7,93.4 421.5,83.2 458.1,73.0 482.5,66.2 499.2,44.4 513.6,49.2 510.3,64.1 501.4,79.8 492.5,84.5 480.3,89.3 458.1,90.0 447.0,96.8 432.6,94.0 415.9,101.5 397.1,110.3" class="ft-land"/><polygon points="495.8,42.4 499.2,30.2 512.5,17.2 543.5,25.4 540.2,32.9 529.1,39.0 504.7,37.6" class="ft-land"/><polygon points="289.4,153.2 289.4,161.3 280.6,174.9 273.9,170.1 279.4,157.9" class="ft-land"/><polygon points="162.9,188.5 168.5,193.9 155.2,200.7 145.2,193.9" class="ft-land"/><polygon points="282.8,198.7 299.4,208.9 293.9,229.3 280.6,232.7 269.5,215.7" class="ft-land"/><polygon points="-0.2,287.0 47.5,310.8 99.7,334.6 66.4,338.0 22.0,317.6" class="ft-land"/><polygon points="238.4,278.2 258.4,293.8 249.5,319.0 227.3,338.0 160.7,338.0 155.2,314.2 205.1,293.8" class="ft-land"/><path d="M 231.2,52.7 Q 239.9,116.5 206.0,171.2" class="ft-arc dom"/><path d="M 231.2,52.7 Q 143.6,80.8 88.6,154.5" class="ft-arc dom"/><path d="M 231.2,52.7 Q 267.6,74.6 287.4,112.2" class="ft-arc dom"/><path d="M 206.0,171.2 Q 257.3,156.3 287.4,112.2" class="ft-arc dom"/><path d="M 206.0,171.2 Q 144.8,180.5 88.6,154.5" class="ft-arc dom"/><path d="M 231.2,52.7 Q 308.9,38.0 372.3,85.3" class="ft-arc intl"/><path d="M 372.3,85.3 Q 431.0,64.7 490.8,81.9" class="ft-arc intl"/><path d="M 231.2,52.7 Q 368.0,5.0 490.8,81.9" class="ft-arc intl"/><path d="M 490.8,81.9 Q 259.0,142.8 92.6,315.2" class="ft-arc intl-main"/><path d="M 206.0,171.2 Q 166.6,256.8 92.6,315.2" class="ft-arc intl"/><path d="M 231.2,52.7 Q 119.7,158.3 68.4,303.0" class="ft-arc intl"/><path d="M 68.4,303.0 Q 78.3,313.5 92.6,315.2" class="ft-arc intl"/><path d="M 92.6,315.2 Q 135.6,170.1 231.2,52.7" class="ft-arc intl-main"/><circle cx="231.2" cy="52.7" r="5" fill="#1F4E79" stroke="var(--bg)" stroke-width="1.5"/><text x="241.2" y="64.7" text-anchor="start" class="ft-map-lbl">北京</text><circle cx="287.4" cy="112.2" r="3.2" fill="#5C786C" stroke="var(--bg)" stroke-width="1.5"/><text x="297.4" y="116.2" text-anchor="start" class="ft-map-lbl">华东六城</text><circle cx="88.6" cy="154.5" r="3.2" fill="#5C786C" stroke="var(--bg)" stroke-width="1.5"/><text x="78.6" y="154.5" text-anchor="end" class="ft-map-lbl">云南/贵州</text><circle cx="206.0" cy="171.2" r="5" fill="#1F4E79" stroke="var(--bg)" stroke-width="1.5"/><text x="218.0" y="175.2" text-anchor="start" class="ft-map-lbl">深/港/澳</text><circle cx="372.3" cy="85.3" r="3.2" fill="#5C786C" stroke="var(--bg)" stroke-width="1.5"/><text x="372.3" y="73.3" text-anchor="middle" class="ft-map-lbl">釜山</text><circle cx="490.8" cy="81.9" r="5" fill="#C84B31" stroke="var(--bg)" stroke-width="1.5"/><text x="486.8" y="67.9" text-anchor="middle" class="ft-map-lbl">东京/千叶</text><circle cx="68.4" cy="303.0" r="3.2" fill="#5C786C" stroke="var(--bg)" stroke-width="1.5"/><text x="58.4" y="301.0" text-anchor="end" class="ft-map-lbl">雪邦</text><circle cx="92.6" cy="315.2" r="5" fill="#C84B31" stroke="var(--bg)" stroke-width="1.5"/><text x="104.6" y="319.2" text-anchor="start" class="ft-map-lbl">新加坡</text></g>
+      <rect x="22" y="22" width="516" height="316" rx="3" fill="none" stroke="var(--hairline-strong)" stroke-width="0.75"/>
+      <text x="34" y="328" class="viz-sub">■ 蓝色虚线：国内狂飞 · ■ 赤陶实线：4 国跨国航迹（日/新/韩/马）</text>
+    </svg>
+        </div>
+      </div>
+
+      <div class="story-gallery-head reveal">
+        <div class="sg-title">📮 阿泽的 2026 环球明信片墙：港澳 × 新加坡 × 云南 × 东京 × 深秋北京 <span class="sg-pill">15 张真实旅行照</span></div>
+        <div class="sg-hint">每张卡片都标好了真实拍摄地 · 点击看原图</div>
+      </div>
+      <div class="photo-grid-3 reveal">
+        <figure class="photo-card" data-lb="0" tabindex="0" role="button" aria-label="查看大图：澳门 · 大桥日出">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_macau_dawn.jpg" alt="澳门 · 大桥日出 - 年初的绝美开场：金色太阳刚好落在澳门大桥双塔正中央" style="object-position:50% 50%;"/>
+        <span class="pc-loc red">📍 澳门 · 大桥日出</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.01.15</span>
+        <span class="pc-text">年初的绝美开场：金色太阳刚好落在澳门大桥双塔正中央</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="3" tabindex="0" role="button" aria-label="查看大图：香港 · 海岸礁石">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_hk_coast.jpg" alt="香港 · 海岸礁石 - 跑完全马第二天去海边吹风徒步，腿酸但心超自由" style="object-position:50% 34%;"/>
+        <span class="pc-loc">📍 香港 · 海岸礁石</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.01.20</span>
+        <span class="pc-text">跑完全马第二天去海边吹风徒步，腿酸但心超自由</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="14" tabindex="0" role="button" aria-label="查看大图：山巅 · 橘色晨光">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_summit.jpg" alt="山巅 · 橘色晨光 - 五一清晨站在山顶拥抱整片朝霞，世界辽阔得让人想大喊" style="object-position:50% 36%;"/>
+        <span class="pc-loc">📍 山巅 · 橘色晨光</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.01</span>
+        <span class="pc-text">五一清晨站在山顶拥抱整片朝霞，世界辽阔得让人想大喊</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="17" tabindex="0" role="button" aria-label="查看大图：新加坡 · 植物园棕榈谷">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_sg_botanic.jpg" alt="新加坡 · 植物园棕榈谷 - 大片热带棕榈与蓬松白云，在狮城撞进一片会呼吸的绿意里" style="object-position:50% 55%;"/>
+        <span class="pc-loc pine">📍 新加坡 · 植物园棕榈谷</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.18</span>
+        <span class="pc-text">大片热带棕榈与蓬松白云，在狮城撞进一片会呼吸的绿意里</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="18" tabindex="0" role="button" aria-label="查看大图：新加坡 · 滨海湾擎天树">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_sg_supertrees.jpg" alt="新加坡 · 滨海湾擎天树 - 清晨雾气中的未来感天空树，就像走进现实版的科幻生态花园" style="object-position:50% 45%;"/>
+        <span class="pc-loc pine">📍 新加坡 · 滨海湾擎天树</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.18</span>
+        <span class="pc-text">清晨雾气中的未来感天空树，就像走进现实版的科幻生态花园</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="42" tabindex="0" role="button" aria-label="查看大图：新加坡 · Google 总部">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_sg_google.jpg" alt="新加坡 · Google 总部 - 打卡狮城 Google 绿植墙！双语 × 硬核 AI × 全球化的具象瞬间" style="object-position:50% 28%;"/>
+        <span class="pc-loc red">📍 新加坡 · Google 总部</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.11.28</span>
+        <span class="pc-text">打卡狮城 Google 绿植墙！双语 × 硬核 AI × 全球化的具象瞬间</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="29" tabindex="0" role="button" aria-label="查看大图：云南 · 野生菌火锅">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_mushroom.jpg" alt="云南 · 野生菌火锅 - 国庆滇南穿行第一站：这锅咕嘟冒泡的鲜美菌子谁顶得住！" style="object-position:50% 58%;"/>
+        <span class="pc-loc pine">📍 云南 · 野生菌火锅</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.09.26</span>
+        <span class="pc-text">国庆滇南穿行第一站：这锅咕嘟冒泡的鲜美菌子谁顶得住！</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="30" tabindex="0" role="button" aria-label="查看大图：云南 · 西双版纳">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_monkey.jpg" alt="云南 · 西双版纳 - 在热带雨林偶遇一位很会抢镜的小猕猴向导" style="object-position:50% 36%;"/>
+        <span class="pc-loc pine">📍 云南 · 西双版纳</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.09.30</span>
+        <span class="pc-text">在热带雨林偶遇一位很会抢镜的小猕猴向导</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="31" tabindex="0" role="button" aria-label="查看大图：度假泳池 · Green Day">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_pool_chill.jpg" alt="度假泳池 · Green Day - 什么模型代码都先放一边，泡在碧蓝水里彻底放空" style="object-position:50% 48%;"/>
+        <span class="pc-loc blue">📍 度假泳池 · Green Day</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.10.01</span>
+        <span class="pc-text">什么模型代码都先放一边，泡在碧蓝水里彻底放空</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="33" tabindex="0" role="button" aria-label="查看大图：日本 · 东京成田">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_tokyo_fly.jpg" alt="日本 · 东京成田 - 坐上彩绘客机落地东京，开启秋冬跨国出差连轴转" style="object-position:50% 52%;"/>
+        <span class="pc-loc blue">📍 日本 · 东京成田</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.10.10</span>
+        <span class="pc-text">坐上彩绘客机落地东京，开启秋冬跨国出差连轴转</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="34" tabindex="0" role="button" aria-label="查看大图：日本 · 东京新宿夜街">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_tokyo_shinjuku.jpg" alt="日本 · 东京新宿夜街 - 收工后钻进歌舞伎町的霓虹灯海，感受东京最鲜活的夜晚" style="object-position:50% 60%;"/>
+        <span class="pc-loc red">📍 日本 · 东京新宿夜街</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.10.12</span>
+        <span class="pc-text">收工后钻进歌舞伎町的霓虹灯海，感受东京最鲜活的夜晚</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="35" tabindex="0" role="button" aria-label="查看大图：日本 · 东京塔夜色">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_tokyo_tower.jpg" alt="日本 · 东京塔夜色 - 夜幕里闪耀的暖橘色东京塔，出差路上最浪漫的一眼心动" style="object-position:50% 45%;"/>
+        <span class="pc-loc red">📍 日本 · 东京塔夜色</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.10.13</span>
+        <span class="pc-text">夜幕里闪耀的暖橘色东京塔，出差路上最浪漫的一眼心动</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="38" tabindex="0" role="button" aria-label="查看大图：日本 · 温泉浴衣">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_jp_yukata.jpg" alt="日本 · 温泉浴衣 - 忙完白天高强度调试，晚上换上浴衣对着镜子偷得浮生半日闲" style="object-position:50% 22%;"/>
+        <span class="pc-loc red">📍 日本 · 温泉浴衣</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.11.17</span>
+        <span class="pc-text">忙完白天高强度调试，晚上换上浴衣对着镜子偷得浮生半日闲</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="40" tabindex="0" role="button" aria-label="查看大图：新加坡 · 庆功长桌">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_sg_feast.jpg" alt="新加坡 · 庆功长桌 - 狮城交付冲刺间隙，和跨国战友围坐长桌大快朵颐" style="object-position:50% 38%;"/>
+        <span class="pc-loc">📍 新加坡 · 庆功长桌</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.11.26</span>
+        <span class="pc-text">狮城交付冲刺间隙，和跨国战友围坐长桌大快朵颐</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="37" tabindex="0" role="button" aria-label="查看大图：北京 · 深秋彩林">
+      <div class="pc-frame ar-54">
+        <img src="assets/photos/p_bj_autumn.jpg" alt="北京 · 深秋彩林 - 忙里偷闲看一眼北京最绝的深秋山色，满眼温柔" style="object-position:50% 45%;"/>
+        <span class="pc-loc pine">📍 北京 · 深秋彩林</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.11.01</span>
+        <span class="pc-text">忙里偷闲看一眼北京最绝的深秋山色，满眼温柔</span>
+      </figcaption>
+    </figure>
+      </div>
+
+      <div class="readout-bar reveal" style="margin-top:24px;">
+        <div><strong>🗺️ 年度最野彩蛋</strong><span>国庆 12 天一口气穿过 15 个地方（滇川渝黔吃菌子+偶遇猕猴+喝普米族喜酒）· 澳门解锁了 74.78% 的街头巷尾 · 12 月底已经悄悄开始办<strong>澳大利亚签证</strong>啦！</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第七章 -->
+  <section class="act" id="act-sonic">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>CHAPTER 07</b> 飞得再远、代码写得再溜，真正让这一年发光的，其实是音乐和身边大笑的人。</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">CHAPTER 07 · 音乐、老友与人间烟火</div>
+          <h2 class="act-h2">耳机陪伴的第十年，<br/>和那群抬头大笑的好朋友</h2>
+        </div>
+        <p class="act-dek">
+          网易云并肩走过 <strong>2,956 天（整整十年！）</strong>，今年陪伴 <strong>266 天 / 220 小时</strong>，还见证从“听钢琴曲的人”进化成亲手写 <strong>Aurora AI 作曲软件</strong>的人。而在镜头定格的日常里，春日围圈大笑、墨镜跑友兄弟、瀑布前欢呼、深圳夜宵与热闹喜酒，才是最高级的充电方式。
+        </p>
+      </div>
+
+      <div class="story-gallery-head reveal" style="margin-top:0; border-top:none; padding-top:0;">
+        <div class="sg-title">💛 年度最治愈的 6 张好友与烟火瞬间 <span class="sg-pill">好友 · 跑团 · 烟火</span></div>
+        <div class="sg-hint">看到就会跟着笑出来 · 点击查看大图</div>
+      </div>
+      <div class="photo-grid-3 reveal" style="margin-bottom:40px;">
+        <figure class="photo-card" data-lb="13" tabindex="0" role="button" aria-label="查看大图：春日 · 好友围圈">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_circle.jpg" alt="春日 · 好友围圈 - 年度最治愈合照之一：一群人围成一圈冲着蓝天大笑" style="object-position:50% 50%;"/>
+        <span class="pc-loc red">📍 春日 · 好友围圈</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.04.30</span>
+        <span class="pc-text">年度最治愈合照之一：一群人围成一圈冲着蓝天大笑</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="11" tabindex="0" role="button" aria-label="查看大图：北京 · 晨跑兄弟酷炫出街">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_thu_bros.jpg" alt="北京 · 晨跑兄弟酷炫出街 - 戴上反光墨镜双手比赞！和跑友并肩走在阳光树影下的松弛瞬间" style="object-position:50% 20%;"/>
+        <span class="pc-loc blue">📍 北京 · 晨跑兄弟酷炫出街</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.04.26</span>
+        <span class="pc-text">戴上反光墨镜双手比赞！和跑友并肩走在阳光树影下的松弛瞬间</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="28" tabindex="0" role="button" aria-label="查看大图：山野 · 瀑布前跑团欢呼">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_waterfall_grp.jpg" alt="山野 · 瀑布前跑团欢呼 - 跑完马一起钻进山谷大瀑布！这群跑友不管去哪都能玩成风景线" style="object-position:50% 58%;"/>
+        <span class="pc-loc pine">📍 山野 · 瀑布前跑团欢呼</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.07.19</span>
+        <span class="pc-text">跑完马一起钻进山谷大瀑布！这群跑友不管去哪都能玩成风景线</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="15" tabindex="0" role="button" aria-label="查看大图：北京 · 五一湖畔合影">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_swim_may.jpg" alt="北京 · 五一湖畔合影 - 五一湖畔挥汗后和好友开心合影，春风里满是松弛感" style="object-position:50% 44%;"/>
+        <span class="pc-loc pine">📍 北京 · 五一湖畔合影</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.05.01</span>
+        <span class="pc-text">五一湖畔挥汗后和好友开心合影，春风里满是松弛感</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="12" tabindex="0" role="button" aria-label="查看大图：深圳 · 夜宵老友">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_sz_night.jpg" alt="深圳 · 夜宵老友 - 飞了 15 次的深圳，最暖的永远是忙完后和老友吃顿夜宵" style="object-position:50% 35%;"/>
+        <span class="pc-loc blue">📍 深圳 · 夜宵老友</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.04.28</span>
+        <span class="pc-text">飞了 15 次的深圳，最暖的永远是忙完后和老友吃顿夜宵</span>
+      </figcaption>
+    </figure><figure class="photo-card" data-lb="32" tabindex="0" role="button" aria-label="查看大图：国庆 · 喜庆婚礼">
+      <div class="pc-frame ar-sq">
+        <img src="assets/photos/p_wedding.jpg" alt="国庆 · 喜庆婚礼 - 国庆 12 天穿 15 地收官，一桌热热闹闹的人间烟火" style="object-position:50% 38%;"/>
+        <span class="pc-loc">📍 国庆 · 喜庆婚礼</span>
+        <span class="pc-zoom" aria-hidden="true">⤢</span>
+      </div>
+      <figcaption class="pc-cap">
+        <span class="pc-date">2026.10.06</span>
+        <span class="pc-text">国庆 12 天穿 15 地收官，一桌热热闹闹的人间烟火</span>
+      </figcaption>
+    </figure>
+      </div>
+
+      <div class="g-2 reveal" style="align-items:center; border-top:0.5px solid var(--hairline-strong); padding-top:34px;">
+        <div>
+          <div class="print-frame">
+            <img src="assets/plates/grainy_02_sonic.jpg" alt="冬日轻雪与钢琴声波复古颗粒插画"/>
+          </div>
+          <div class="plate-foot">
+            <span>EDITORIAL PRINT 02 · 年度单曲《冬日轻雪》</span>
+            <span>雅尼 364 次 · 鲁多维科 139 次 · 连续 6 年偏爱罗伯托 · ANSON SEABRA</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="viz-head" style="margin-bottom:6px;">
+            <h3 class="viz-title">十年音乐河流（2018 → 2026）</h3>
+            <span class="viz-meta">从古典深潜，流向自由多元的 99 种曲风</span>
+          </div>
+          <svg viewBox="0 0 560 250" class="viz-svg" aria-label="十年网易云曲风河流图">
+      <line x1="34.0" y1="32" x2="34.0" y2="210" class="swiss-grid-v"/><text x="34.0" y="110.2" text-anchor="middle" class="viz-num" fill="var(--ink-2)">23h</text><text x="34.0" y="236" text-anchor="middle" class="viz-month" fill="var(--ink)">2018</text><line x1="116.0" y1="32" x2="116.0" y2="210" class="swiss-grid-v"/><text x="116.0" y="111.7" text-anchor="middle" class="viz-num" fill="var(--ink-2)">22m</text><text x="116.0" y="236" text-anchor="middle" class="viz-month" fill="var(--ink)">2019</text><line x1="198.0" y1="32" x2="198.0" y2="210" class="swiss-grid-v"/><text x="198.0" y="80.1" text-anchor="middle" class="viz-num" fill="var(--ink-2)">274h</text><text x="198.0" y="236" text-anchor="middle" class="viz-month" fill="var(--ink)">2022</text><line x1="280.0" y1="32" x2="280.0" y2="210" class="swiss-grid-v"/><text x="280.0" y="34.7" text-anchor="middle" class="viz-num" fill="var(--ink-2)">652h</text><text x="280.0" y="236" text-anchor="middle" class="viz-month" fill="var(--ink)">2023</text><line x1="362.0" y1="32" x2="362.0" y2="210" class="swiss-grid-v"/><text x="362.0" y="61.9" text-anchor="middle" class="viz-num" fill="var(--ink-2)">425h</text><text x="362.0" y="236" text-anchor="middle" class="viz-month" fill="var(--ink)">2024</text><line x1="444.0" y1="32" x2="444.0" y2="210" class="swiss-grid-v"/><text x="444.0" y="73.7" text-anchor="middle" class="viz-num" fill="var(--ink-2)">327h</text><text x="444.0" y="236" text-anchor="middle" class="viz-month" fill="var(--ink)">2025</text><line x1="526.0" y1="32" x2="526.0" y2="210" class="swiss-grid-v"/><text x="526.0" y="86.6" text-anchor="middle" class="viz-num" fill="#C84B31">220h</text><text x="526.0" y="236" text-anchor="middle" class="viz-month" fill="#C84B31">2026</text>
+      <path d="M 34.0,118.2 C 47.7,118.5 88.7,124.7 116.0,119.7 C 143.3,114.7 170.7,100.9 198.0,88.1 C 225.3,75.3 252.7,45.7 280.0,42.7 C 307.3,39.7 334.7,63.4 362.0,69.9 C 389.3,76.5 416.7,77.6 444.0,81.7 C 471.3,85.8 512.3,92.4 526.0,94.6 L 526.0,109.5 C 512.3,110.0 471.3,110.7 444.0,113.0 C 416.7,115.2 389.3,120.1 362.0,123.0 C 334.7,125.9 307.3,130.3 280.0,130.4 C 252.7,130.5 225.3,125.2 198.0,123.6 C 170.7,122.1 143.3,121.2 116.0,120.9 C 88.7,120.5 47.7,121.5 34.0,121.6 Z" fill="#1F4E79" fill-opacity="0.86"><title>古典 Classical</title></path><path d="M 34.0,121.6 C 47.7,121.5 88.7,120.5 116.0,120.9 C 143.3,121.2 170.7,122.1 198.0,123.6 C 225.3,125.2 252.7,130.5 280.0,130.4 C 307.3,130.3 334.7,125.9 362.0,123.0 C 389.3,120.1 416.7,115.2 444.0,113.0 C 471.3,110.7 512.3,110.0 526.0,109.5 L 526.0,125.3 C 512.3,126.6 471.3,130.2 444.0,133.1 C 416.7,136.0 389.3,138.5 362.0,142.7 C 334.7,147.0 307.3,160.0 280.0,158.7 C 252.7,157.5 225.3,141.4 198.0,135.2 C 170.7,128.9 143.3,123.5 116.0,121.4 C 88.7,119.3 47.7,122.4 34.0,122.6 Z" fill="#C84B31" fill-opacity="0.86"><title>欧美流行 Pop</title></path><path d="M 34.0,122.6 C 47.7,122.4 88.7,119.3 116.0,121.4 C 143.3,123.5 170.7,128.9 198.0,135.2 C 225.3,141.4 252.7,157.5 280.0,158.7 C 307.3,160.0 334.7,147.0 362.0,142.7 C 389.3,138.5 416.7,136.0 444.0,133.1 C 471.3,130.2 512.3,126.6 526.0,125.3 L 526.0,138.1 C 512.3,139.6 471.3,144.0 444.0,147.1 C 416.7,150.1 389.3,151.1 362.0,156.2 C 334.7,161.3 307.3,179.6 280.0,177.5 C 252.7,175.3 225.3,152.6 198.0,143.3 C 170.7,134.1 143.3,125.2 116.0,121.8 C 88.7,118.5 47.7,122.8 34.0,123.0 Z" fill="#4C7A67" fill-opacity="0.86"><title>另类独立 Indie</title></path><path d="M 34.0,123.0 C 47.7,122.8 88.7,118.5 116.0,121.8 C 143.3,125.2 170.7,134.1 198.0,143.3 C 225.3,152.6 252.7,175.3 280.0,177.5 C 307.3,179.6 334.7,161.3 362.0,156.2 C 389.3,151.1 416.7,150.1 444.0,147.1 C 471.3,144.0 512.3,139.6 526.0,138.1 L 526.0,143.3 C 512.3,145.2 471.3,151.1 444.0,154.8 C 416.7,158.4 389.3,159.5 362.0,165.3 C 334.7,171.2 307.3,192.7 280.0,190.0 C 252.7,187.2 225.3,160.4 198.0,149.1 C 170.7,137.8 143.3,126.3 116.0,122.1 C 88.7,117.8 47.7,123.3 34.0,123.5 Z" fill="#8C7D68" fill-opacity="0.86"><title>民谣 Folk</title></path><path d="M 34.0,123.5 C 47.7,123.3 88.7,117.8 116.0,122.1 C 143.3,126.3 170.7,137.8 198.0,149.1 C 225.3,160.4 252.7,187.2 280.0,190.0 C 307.3,192.7 334.7,171.2 362.0,165.3 C 389.3,159.5 416.7,158.4 444.0,154.8 C 471.3,151.1 512.3,145.2 526.0,143.3 L 526.0,147.4 C 512.3,149.6 471.3,156.2 444.0,160.3 C 416.7,164.4 389.3,165.5 362.0,172.1 C 334.7,178.6 307.3,202.3 280.0,199.3 C 252.7,196.3 225.3,166.7 198.0,153.9 C 170.7,141.1 143.3,127.3 116.0,122.3 C 88.7,117.3 47.7,123.5 34.0,123.8 Z" fill="#B8AEA0" fill-opacity="0.86"><title>新世纪 New Age</title></path>
+    </svg>
+          <div style="display:flex; flex-wrap:wrap; gap:14px; font-size:11.8px; color:var(--ink-2); margin:6px 0 16px;">
+            <span><b style="color:#C84B31;">■</b> 欧美流行 30%</span>
+            <span><b style="color:#1F4E79;">■</b> 古典钢琴 28%</span>
+            <span><b style="color:#4C7A67;">■</b> 另类独立 24%</span>
+            <span><b style="color:#8C7D68;">■</b> 温暖民谣 10%</span>
+            <span><b style="color:#B8AEA0;">■</b> 新世纪 8%</span>
+          </div>
+
+          <div class="quote-grid">
+            <div class="q-card red">
+              <div class="q-date">2026.03.13 · 想通一件事</div>
+              <div class="q-txt">「出卖的不是时间，而是创造的价值。少瞎忙，多聚焦！」</div>
+            </div>
+            <div class="q-card">
+              <div class="q-date">2026.05.20 · 新加坡回程夜航</div>
+              <div class="q-txt">「双语 × 硬核技术 × 全球视野，这三张牌握紧了！」</div>
+            </div>
+            <div class="q-card">
+              <div class="q-date">2026.06.08 · 给自己的提醒</div>
+              <div class="q-txt">「懂透底层心里才稳。学会做减法，好好陪伴家人。」</div>
+            </div>
+            <div class="q-card red">
+              <div class="q-date">2026.11.29 · GREEN DAY</div>
+              <div class="q-txt">「每周留出完整的 Green Day，不看代码，去爱、去吹风！」</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第八章 -->
+  <section class="act tinted" id="act-2027" style="border-bottom:none;">
+    <div class="wrap">
+      <div class="story-bridge reveal"><b>FINALE → 2027</b> 2026 的故事精彩落幕，2027 的彩蛋预告片已经开始放映！</div>
+      <div class="act-head reveal">
+        <div>
+          <div class="act-tag">FINALE · 2027 快乐新副本</div>
+          <h2 class="act-h2">2027 平衡之岛：<br/>睡够 7 小时、玩转铁三、继续走世界</h2>
+        </div>
+        <p class="act-dek">
+          如果说 2026 是火力全开、到处解锁成就的“狂飙第一季”，那 2027 就是既酷又松弛的<strong>“黄金第二季”</strong>！重点就抓最在意的那两件大事——<strong>把运动和睡眠养回巅峰</strong>，以及<strong>让作品和脚步一起走向更大的世界</strong>！
+        </p>
+      </div>
+
+      <div class="reveal" style="max-width:900px; margin:0 auto 42px;">
+        <div class="diorama-stage">
+          <img src="assets/plates/diorama_04_2027.jpg" alt="2027 平衡之岛 3D 微缩景观"/>
+        </div>
+        <div class="plate-foot">
+          <span>MINIATURE WORLD 04 · 2027 平衡之岛</span>
+          <span>左岸：23:30 温暖小屋 &amp; 铁三赛道 · 右岸：全球灯塔 &amp; 5×GB10 超算</span>
+        </div>
+      </div>
+
+      <div class="g-2 reveal" style="margin-bottom:34px;">
+        <div class="strat-panel red">
+          <div class="viz-meta" style="color:var(--accent); margin-bottom:6px;">2027 头号任务 I · 运动与睡眠重启</div>
+          <h3 class="viz-title" style="font-size:1.45rem; margin-bottom:12px;">把法拉利发动机，配上顶级充电桩</h3>
+          <div class="strat-item">
+            <div class="strat-n">01</div>
+            <div>
+              <div class="strat-t">23:30 关灯大法：把睡眠从 5h 11m 拉回 7h 15m+</div>
+              <div class="strat-d">把深夜 23:00 的脑洞黄金档挪到晚上 8:30–10:30；出差再忙也不通宵，好好宠爱这颗 48 bpm 的强心脏和换季呼吸道。</div>
+            </div>
+          </div>
+          <div class="strat-item">
+            <div class="strat-n">02</div>
+            <div>
+              <div class="strat-t">铁人三项登场！冲击 IRONMAN 70.3 &amp; 破 3:50 全马</div>
+              <div class="strat-d">早就有前 5% 的心肺和泳池 4 PR 底座了！每月稳稳攒 80–120 km 跑游骑，明年去铁三赛场再开一次香槟！</div>
+            </div>
+          </div>
+          <div class="strat-item" style="border-bottom:none;">
+            <div class="strat-n">03</div>
+            <div>
+              <div class="strat-t">告别年底运动断档，守住每周一天 Green Day</div>
+              <div class="strat-d">就算 Q4 飞出国交付，也要雷打不动保底“每周 3 次 30 分钟轻运动”，每周留一天彻底放空晒太阳！</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="strat-panel blue">
+          <div class="viz-meta" style="color:var(--cobalt); margin-bottom:6px;">2027 头号任务 II · 全球化继续狂飙</div>
+          <h3 class="viz-title" style="font-size:1.45rem; margin-bottom:12px;">让好作品自己坐飞机，去到更多国家</h3>
+          <div class="strat-item">
+            <div class="strat-n">01</div>
+            <div>
+              <div class="strat-t">新加坡 &amp; 日本爆款方案，变成“拿来就用”的标准产品</div>
+              <div class="strat-d">把今年在狮城和东京验证成功的大屏交互、三折幕和三语 AI 试衣打包成轻部署产品，少熬现场、多赚复利！</div>
+            </div>
+          </div>
+          <div class="strat-item">
+            <div class="strat-n">02</div>
+            <div>
+              <div class="strat-t">借力国际生态，打响「无界灵境」海外名片</div>
+              <div class="strat-d">联动 Ross Video、2027 ISLE 国际大展，把 3DGS 空间方案发成英文开源项目，让海外同行主动找上门！</div>
+            </div>
+          </div>
+          <div class="strat-item" style="border-bottom:none;">
+            <div class="strat-n">03</div>
+            <div>
+              <div class="strat-t">解锁南半球新地图：澳大利亚出发！</div>
+              <div class="strat-d">带着 GAW 练出来的流利英语，先飞向已经在办签证的<strong>澳大利亚</strong>，再去把塞伦盖蒂大草原和朝圣之路一点点变成真实照片！</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="plaque-row reveal" style="margin:0;">
+        <div class="plaque">
+          <div class="plaque-k blue">⚡ 2027 隐藏任务 III · 玩转 5×GB10</div>
+          <h3>用 605G 桌边超算，亲手炼出专属大模型</h3>
+          <p>今年刚验收的 5 台 GB10 别吃灰！亲手跑通 1–2 个空间垂类模型微调与评测，把那唯一的 74 分短板直接拉满到 90+！</p>
+        </div>
+        <div class="plaque">
+          <div class="plaque-k">✨ 2027 隐藏任务 IV · 轻松做减法</div>
+          <h3>从 14 个好点子里，挑出 2 个王炸做成标杆</h3>
+          <p>2026 证明了什么都能做成；2027 把最亮的光聚在 1–2 个旗舰产品上，更从容、更开心，也走得更远！</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="colophon">✨ 致敬 2026，欢迎来到更精彩、更松弛的 2027！</div>
+      <p>
+        ZE YIN · 2026 年度故事志 · 收录 43 张真实足迹照片与 6 大互动可视化图谱。
+      </p>
+      <p style="font-family:var(--mono); font-size:10.5px; letter-spacing:0.16em; margin-top:10px; color:var(--accent);">
+        ZE YIN · MMXXVI ANNUAL STORY EDITION · JANUARY 2027
+      </p>
+    </div>
+  </footer>
+
+  <!-- Cinema Lightbox -->
+  <div class="lb-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="2026 照片影院模式">
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="关闭">✕</button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+    <div class="lb-dialog">
+      <div class="lb-stage">
+        <img class="lb-img" id="lbImg" src="" alt=""/>
+      </div>
+      <div class="lb-info">
+        <div class="lb-top-row">
+          <span class="lb-loc" id="lbLoc"></span>
+          <span class="lb-date" id="lbDate"></span>
+          <span class="lb-count" id="lbCount"></span>
+        </div>
+        <div class="lb-cap" id="lbCap"></div>
+      </div>
+    </div>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
+  </div>
+
+  <script>
+    const root = document.documentElement;
+    const tBtn = document.getElementById('themeToggle');
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('theme') === 'charcoal') {
+      root.setAttribute('data-theme', 'charcoal');
+      tBtn.textContent = '纸质';
+    }
+    tBtn.addEventListener('click', () => {
+      const dark = root.getAttribute('data-theme') === 'charcoal';
+      root.setAttribute('data-theme', dark ? 'paper' : 'charcoal');
+      tBtn.textContent = dark ? '夜间' : '纸质';
+    });
+
+    const bar = document.getElementById('progressBar');
+    const links = Array.from(document.querySelectorAll('.nav-links a'));
+    const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    function onScroll() {
+      const dh = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (dh > 0 ? Math.min(100, (window.scrollY / dh) * 100) : 0) + '%';
+      let cur = secs[0]?.id;
+      for (const s of secs) if (s.getBoundingClientRect().top <= 165) cur = s.id;
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    if (params.get('reveal') === 'all') {
+      root.classList.add('no-anim');
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    } else {
+      const io = new IntersectionObserver(es => {
+        es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.04, rootMargin: '110px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    }
+
+    const skNodes = document.querySelectorAll('.sk-node');
+    const skFlows = document.querySelectorAll('.sk-flow');
+    function hlSankey(id) {
+      skFlows.forEach(f => {
+        const hit = !id || f.dataset.src === id || f.dataset.dst === id;
+        f.classList.toggle('hl', !!id && hit);
+        f.classList.toggle('dim', !!id && !hit);
+      });
+    }
+    skNodes.forEach(n => {
+      n.addEventListener('mouseenter', () => hlSankey(n.dataset.id));
+      n.addEventListener('mouseleave', () => hlSankey(null));
+    });
+    skFlows.forEach(f => {
+      f.addEventListener('mouseenter', () => {
+        skFlows.forEach(x => { x.classList.toggle('hl', x === f); x.classList.toggle('dim', x !== f); });
+      });
+      f.addEventListener('mouseleave', () => hlSankey(null));
+    });
+
+    const ridgeMeta = ["1月 · 开门红！在澳门大桥看日出，接着穿荧光绿在香港渣打全马 3:58:49 破四冲线，狂刷 158 km！", "2月 · 一边写网站提交 34 次，一边去北京前沿沙龙追「AI 原生宇宙」——还顺手启动了全年英语演讲。", "3月 · 重返阶梯教室记笔记，香山越野赛张开双臂撞红线，还和清华晨跑队切了定制路线大蛋糕！", "4月 · 带队拿下哈佛×清华 AI 黑客松亚军！月底在深圳和老友吃夜宵，还拍到了年度最治愈的围圈大笑。", "5月 · 五一山巅看橘色日出+公开水域畅游，首赴新加坡点亮心愿单，月底登台接过瑞士 UMEF 硕士 Offer！", "6月 · 神奇大爆发！崇礼「越山向海」接力开香槟、挂证走进鸟巢舞美后台、单次狂游 4,200m 刷 4 PR，清华驭风班开课！", "7月 · 带完清北暑期 AI 营，飞回凉都老家贵州六盘水，和跑友牵手笑着跑完一场夏日家乡全马！", "8月 · 清华驭风 NLP 班开课，智显 AI 训战中心正式上线，日本沉浸展厅项目也悄悄拉开大幕。", "9月 · 9.11 官宣创立自己的公司「北京无界灵境」！月底飞去云南吃野生菌火锅、在西双版纳偶遇抢镜小猕猴。", "10月 · 国庆 12 天横穿 15 地+泡泳池放空+喝喜酒；紧接着坐彩绘飞机首赴东京，还上线了 3D「绘廊」画廊！", "11月 · 高光连击！东京展台 4608×1024 三折幕完美点亮全员欢呼，转场新加坡打卡 Google 总部绿植墙！", "12月 · 大圆满收官：中国移动新加坡顺利验收、瑞士硕士论文定稿、清华硬核实验全部通关，顺手点亮 5 台 GB10 桌边超算！"];
+    const rHits = document.querySelectorAll('.ridge-hit');
+    const rCur = document.getElementById('ridgeCursor');
+    const rLbl = document.getElementById('ridgeLabel');
+    const rTxt = document.getElementById('ridgeText');
+    const padL = 188, step = (1120 - 188 - 178) / 11.0;
+    rHits.forEach(h => {
+      const idx = parseInt(h.dataset.idx, 10);
+      const act = () => {
+        const x = padL + idx * step;
+        rCur.setAttribute('x1', x.toFixed(1));
+        rCur.setAttribute('x2', x.toFixed(1));
+        rLbl.textContent = (idx + 1) + '月彩蛋';
+        rTxt.textContent = ridgeMeta[idx];
+      };
+      h.addEventListener('mouseenter', act);
+      h.addEventListener('click', act);
+    });
+
+    const sbArcs = document.querySelectorAll('.sb-arc');
+    const sbT = document.getElementById('sbTitle');
+    const sbD = document.getElementById('sbDetail');
+    sbArcs.forEach(a => {
+      const show = () => { sbT.textContent = a.dataset.title; sbD.textContent = a.dataset.detail; };
+      a.addEventListener('mouseenter', show);
+      a.addEventListener('click', show);
+    });
+
+    const chArcs = document.querySelectorAll('.ch-arc');
+    const chRibs = document.querySelectorAll('.ch-ribbon');
+    function hlChord(g) {
+      chRibs.forEach(r => {
+        const hit = g === null || r.dataset.a === g || r.dataset.b === g;
+        r.classList.toggle('hl', g !== null && hit);
+        r.classList.toggle('dim', g !== null && !hit);
+      });
+    }
+    chArcs.forEach(a => {
+      a.addEventListener('mouseenter', () => hlChord(a.dataset.g));
+      a.addEventListener('mouseleave', () => hlChord(null));
+    });
+
+    const lbMeta = [{"key": "p_macau_dawn", "date": "2026.01.15", "loc": "澳门 · 大桥日出", "cap": "年初的绝美开场：金色太阳刚好落在澳门大桥双塔正中央"}, {"key": "p_hk_finish", "date": "2026.01.18", "loc": "香港 · 渣打全马破四", "cap": "3:58:49！穿着荧光绿背心张开双臂冲过香江赛道，开心到飞起"}, {"key": "p_hku_wall", "date": "2026.01.19", "loc": "香港 · 香港大学红砖墙", "cap": "跑完港马顺路打卡港大经典红砖墙，暖橘灯光映出年初的好心情"}, {"key": "p_hk_coast", "date": "2026.01.20", "loc": "香港 · 海岸礁石", "cap": "跑完全马第二天去海边吹风徒步，腿酸但心超自由"}, {"key": "p_cr_talk", "date": "2026.02.28", "loc": "北京 · AI 前沿现场", "cap": "年初就在现场追「AI 原生宇宙」，年底自己成了造宇宙的人"}, {"key": "p_classroom", "date": "2026.03.23", "loc": "北京 · 高校课堂", "cap": "重新坐进阶梯教室听课记笔记，越学越觉得世界真大"}, {"key": "p_xs_tape", "date": "2026.03.29", "loc": "北京 · 香山越野赛", "cap": "张开双臂冲破红线！春天的山野风把所有疲惫都吹散了"}, {"key": "p_xs_cake", "date": "2026.03.29", "loc": "北京 · 清华晨跑队", "cap": "跑完越野还有定制的山野路线大蛋糕，这群跑友太会玩了"}, {"key": "p_aiconf", "date": "2026.04.17", "loc": "北京 · AI 共进会", "cap": "核心伙伴 AI 共进会全场满座，把技术讲给更多人听"}, {"key": "p_thu_mara_grp", "date": "2026.04.26", "loc": "北京 · 清华晨跑队马拉松", "cap": "2026 晨跑队第一届马拉松大合照！满屏笑容与奖牌，青春感直接溢出"}, {"key": "p_thu_water", "date": "2026.04.26", "loc": "北京 · 晨跑队志愿补给", "cap": "化身赛道最热情递水官！把补给杯和加油声一起递给奔跑的伙伴"}, {"key": "p_thu_bros", "date": "2026.04.26", "loc": "北京 · 晨跑兄弟酷炫出街", "cap": "戴上反光墨镜双手比赞！和跑友并肩走在阳光树影下的松弛瞬间"}, {"key": "p_sz_night", "date": "2026.04.28", "loc": "深圳 · 夜宵老友", "cap": "飞了 15 次的深圳，最暖的永远是忙完后和老友吃顿夜宵"}, {"key": "p_circle", "date": "2026.04.30", "loc": "春日 · 好友围圈", "cap": "年度最治愈合照之一：一群人围成一圈冲着蓝天大笑"}, {"key": "p_summit", "date": "2026.05.01", "loc": "山巅 · 橘色晨光", "cap": "五一清晨站在山顶拥抱整片朝霞，世界辽阔得让人想大喊"}, {"key": "p_swim_may", "date": "2026.05.01", "loc": "北京 · 五一湖畔合影", "cap": "五一湖畔挥汗后和好友开心合影，春风里满是松弛感"}, {"key": "p_sz_run", "date": "2026.05.16", "loc": "深圳 · 05:56 晨跑 8km", "cap": "凌晨 5:56 起跑打卡红桥与满眼绿意，清晨的深圳只属于早起跑者"}, {"key": "p_sg_botanic", "date": "2026.05.18", "loc": "新加坡 · 植物园棕榈谷", "cap": "大片热带棕榈与蓬松白云，在狮城撞进一片会呼吸的绿意里"}, {"key": "p_sg_supertrees", "date": "2026.05.18", "loc": "新加坡 · 滨海湾擎天树", "cap": "清晨雾气中的未来感天空树，就像走进现实版的科幻生态花园"}, {"key": "p_sg_cycle", "date": "2026.05.18", "loc": "新加坡 · 滨海湾单车骑行", "cap": "在擎天树下迎着晚风骑行 3.75 km，把出差过成一场城市微旅行"}, {"key": "p_strava_run", "date": "2026.05.18", "loc": "新加坡 · 橘色落日晚跑", "cap": "5.85 km 落日慢跑！在热带晚霞和复古路灯下跑出电影氛围感"}, {"key": "p_umef_offer", "date": "2026.05.30", "loc": "瑞士 UMEF 开学典礼", "cap": "正式接过应用人工智能硕士录取书，开启一边打仗一边读书的一年"}, {"key": "p_htc_run", "date": "2026.06.14", "loc": "崇礼 · 越山向海接力", "cap": "奔跑在 6 月青山林荫道上，风里都是夏天的味道"}, {"key": "p_htc_champ", "date": "2026.06.14", "loc": "崇礼 · 越山向海完赛", "cap": "挂上奖牌举起香槟！越山向海人车接力和队友一起疯一起赢"}, {"key": "p_birdnest", "date": "2026.06.14", "loc": "北京 · 国家体育场鸟巢", "cap": "挂上舞美工程证走进鸟巢后台，解锁年度神奇副本"}, {"key": "p_birdnest_stage", "date": "2026.06.14", "loc": "北京 · 鸟巢舞美震撼现场", "cap": "满场赤红光束与巨幕舞美同步点亮，身临其境直接燃到起鸡皮疙瘩！"}, {"key": "p_pool_50m", "date": "2026.06.19", "loc": "户外 · 50米青山露天泳池", "cap": "背靠整片翠绿山林畅游 50 米大池！今年一口气刷破 4 项游泳 PR"}, {"key": "p_lps_mara", "date": "2026.07.19", "loc": "贵州 · 六盘水家乡全马", "cap": "回到凉都老家跑一场夏天全马，和跑友牵手冲刺笑开花"}, {"key": "p_waterfall_grp", "date": "2026.07.19", "loc": "山野 · 瀑布前跑团欢呼", "cap": "跑完马一起钻进山谷大瀑布！这群跑友不管去哪都能玩成风景线"}, {"key": "p_mushroom", "date": "2026.09.26", "loc": "云南 · 野生菌火锅", "cap": "国庆滇南穿行第一站：这锅咕嘟冒泡的鲜美菌子谁顶得住！"}, {"key": "p_monkey", "date": "2026.09.30", "loc": "云南 · 西双版纳", "cap": "在热带雨林偶遇一位很会抢镜的小猕猴向导"}, {"key": "p_pool_chill", "date": "2026.10.01", "loc": "度假泳池 · Green Day", "cap": "什么模型代码都先放一边，泡在碧蓝水里彻底放空"}, {"key": "p_wedding", "date": "2026.10.06", "loc": "国庆 · 喜庆婚礼", "cap": "国庆 12 天穿 15 地收官，一桌热热闹闹的人间烟火"}, {"key": "p_tokyo_fly", "date": "2026.10.10", "loc": "日本 · 东京成田", "cap": "坐上彩绘客机落地东京，开启秋冬跨国出差连轴转"}, {"key": "p_tokyo_shinjuku", "date": "2026.10.12", "loc": "日本 · 东京新宿夜街", "cap": "收工后钻进歌舞伎町的霓虹灯海，感受东京最鲜活的夜晚"}, {"key": "p_tokyo_tower", "date": "2026.10.13", "loc": "日本 · 东京塔夜色", "cap": "夜幕里闪耀的暖橘色东京塔，出差路上最浪漫的一眼心动"}, {"key": "p_debug", "date": "2026.10.14", "loc": "项目现场 · 联调瞬间", "cap": "围在机箱旁死磕联调——酷炫大屏背后最真实的日常"}, {"key": "p_bj_autumn", "date": "2026.11.01", "loc": "北京 · 深秋彩林", "cap": "忙里偷闲看一眼北京最绝的深秋山色，满眼温柔"}, {"key": "p_jp_yukata", "date": "2026.11.17", "loc": "日本 · 温泉浴衣", "cap": "忙完白天高强度调试，晚上换上浴衣对着镜子偷得浮生半日闲"}, {"key": "p_japan_expo", "date": "2026.11.19", "loc": "日本 · AVIX 沉浸展台", "cap": "4608×1024 三折幕完美点亮，中日团队在展台前开心比耶！"}, {"key": "p_sg_feast", "date": "2026.11.26", "loc": "新加坡 · 庆功长桌", "cap": "狮城交付冲刺间隙，和跨国战友围坐长桌大快朵颐"}, {"key": "p_ross_sg", "date": "2026.11.27", "loc": "新加坡 · Ross 国际生态", "cap": "打卡 Ross Video 新加坡总部！和亚太国际伙伴同框交流空间播控"}, {"key": "p_sg_google", "date": "2026.11.28", "loc": "新加坡 · Google 总部", "cap": "打卡狮城 Google 绿植墙！双语 × 硬核 AI × 全球化的具象瞬间"}];
+    const lbSrc = {};
+    document.querySelectorAll('[data-lb]').forEach(el => {
+      const idx = parseInt(el.dataset.lb, 10);
+      const img = el.querySelector('img');
+      if (img && !lbSrc[idx]) lbSrc[idx] = img.getAttribute('src');
+    });
+
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbLoc = document.getElementById('lbLoc');
+    const lbDate = document.getElementById('lbDate');
+    const lbCount = document.getElementById('lbCount');
+    const lbCap = document.getElementById('lbCap');
+    let lbIdx = 0;
+
+    function showLb(idx) {
+      lbIdx = (idx + lbMeta.length) % lbMeta.length;
+      const m = lbMeta[lbIdx];
+      lbImg.src = lbSrc[lbIdx] || '';
+      lbImg.alt = m.loc + ' - ' + m.cap;
+      lbLoc.textContent = '📍 ' + m.loc;
+      lbDate.textContent = m.date;
+      lbCount.textContent = String(lbIdx + 1).padStart(2, '0') + ' / ' + String(lbMeta.length).padStart(2, '0');
+      lbCap.textContent = m.cap;
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLb() {
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-lb]').forEach(el => {
+      el.addEventListener('click', () => showLb(parseInt(el.dataset.lb, 10)));
+      el.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showLb(parseInt(el.dataset.lb, 10)); }
+      });
+    });
+    document.getElementById('openAlbumBtn').addEventListener('click', () => showLb(0));
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', () => showLb(lbIdx - 1));
+    document.getElementById('lbNext').addEventListener('click', () => showLb(lbIdx + 1));
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLb();
+      else if (e.key === 'ArrowLeft') showLb(lbIdx - 1);
+      else if (e.key === 'ArrowRight') showLb(lbIdx + 1);
+    });
+  </script>
+</body>
+</html>
